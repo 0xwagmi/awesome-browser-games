@@ -36,7 +36,7 @@
 - [Formula Blood](https://formula-blood.vercel.app/) — Chase a championship across five circuits in a field of 20 cars. `Desktop & mobile`
 - [Miettes](https://miettes.freudix.studio/) — Race miniature cars around giant obstacles on a picnic table. `1–6 players` [Preview](assets/miettes.jpg)
 - [Rain Stage VIII](https://rain-stage-viii.dsaroha231.workers.dev/) — Race your best ghost on a 6 km motorcycle rally. `Time trial`
-
+- [Summer Ride](https://bravekingame.com/summer-ride/) — Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake. Free in your browser. [![Source: X](assets/icons/x.svg)](https://x.com/nicky_tengku/status/2137191729069772904 "Original post on X") [Preview](assets/summer-ride.jpg)
 ### Shooters and survival
 
 - [OpenIGI](https://openigi.com/) — Revisit the original Project I.G.I. and I.G.I. 2 campaigns. `Browser port` `Online co-op`
