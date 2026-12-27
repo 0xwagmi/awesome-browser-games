@@ -1,0 +1,61 @@
+# Awesome Browser Games
+
+**Wait, this runs in a browser?** A curated list of browser ports, indie games, and vibe-coded projects. Click a title to play. No separate install.
+
+## What should I play?
+
+| Cruise an open city | Survive with friends | Race on your phone |
+| :---: | :---: | :---: |
+| [![Ocean Drive at sunset](assets/vice-city-online.jpg)](https://vco.wtf/) | [![A zombie horde on a forest road](assets/survive-the-night.jpg)](https://survivethenightgame.com/) | [![A red grand prix car at speed](assets/formula-blood.jpg)](https://formula-blood.vercel.app/) |
+| **[Vice City Online](https://vco.wtf/)** | **[Survive The Night](https://survivethenightgame.com/)** | **[Formula Blood](https://formula-blood.vercel.app/)** |
+
+## Contents
+
+**Games:** [Arcade](#arcade) · [Exploration](#exploration) · [Open world](#open-world) · [Racing](#racing) · [Shooters & survival](#shooters-and-survival)
+
+**More:** [Browser experiments](#browser-experiments) · [Submit a game](#submit-a-game)
+
+## Games
+
+### Arcade
+
+- [Wrong Way Chicken](https://wrongwaychicken.ohscene.com/) — Dodge oncoming traffic on a wet motorway. You’re the chicken. [Preview](assets/wrong-way-chicken.jpg)
+
+### Exploration
+
+- [Bisāt](https://bisat.pages.dev/) — Take a flying carpet for a spin. Use `WASD` to steer and `Space` to rise.
+- [Slopwater](https://games.tslop.org/slopwater/) — Follow sonar to sunken ruins in a tiny submarine. [Preview](assets/slopwater.jpg)
+
+### Open world
+
+- [Vice City Online](https://vco.wtf/) — Race friends, pull off stunts, and lose the cops in an ’80s beach city. `Multiplayer`
+
+### Racing
+
+- [Formula Blood](https://formula-blood.vercel.app/) — Chase a championship across five circuits in a field of 20 cars. `Desktop & mobile`
+- [Miettes](https://miettes.freudix.studio/) — Race miniature cars around giant obstacles on a picnic table. `1–6 players` [Preview](assets/miettes.jpg)
+- [Rain Stage VIII](https://rain-stage-viii.dsaroha231.workers.dev/) — Race your best ghost on a 6 km motorcycle rally. `Time trial`
+
+### Shooters and survival
+
+- [OpenIGI](https://openigi.com/) — Revisit the original Project I.G.I. and I.G.I. 2 campaigns. `Browser port` `Online co-op`
+- [Survive The Night](https://survivethenightgame.com/) — Scavenge by day, hold off zombies at night, and fix the getaway car. `1–16 players`
+
+## Browser experiments
+
+- [PortraitOrbit](https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio) — Animate a 3D portrait in your browser. By rafaelcaricio. [Preview](assets/portrait-orbit.jpg)
+
+## Submit a game
+
+Choose **Issues → New issue → Suggest a game** or send a pull request. Games must be playable in a browser without a separate install.
+
+- Include the direct play link, creator credit, and one sentence about what the player does.
+- Add the entry alphabetically under its main genre. Include player counts or device support when known.
+- For vibe-coded games, link to a creator post or devlog about how they built it.
+- For a featured pick, include an official preview image link or a screenshot you have permission to share.
+
+Dead link or game won’t load? Choose **Issues → New issue → Report a broken game**. If the game moved, include its new official URL.
+
+[↑ Back to contents](#contents)
+
+<sub>Games run on external sites. Cover images are adapted from the linked sites’ Open Graph previews. Games and artwork belong to their respective owners.</sub>

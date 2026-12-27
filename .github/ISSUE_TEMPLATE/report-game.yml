@@ -1,0 +1,28 @@
+name: Report a broken game
+description: Flag a dead link, changed address, or game that no longer works.
+title: "[Broken game] "
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game title or listed URL
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened?
+      description: Include any error message and the steps to reproduce it. Remove personal information.
+      placeholder: The menu loads, but pressing Play leaves a blank screen.
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Browser and device
+      placeholder: Safari on iPhone
+  - type: input
+    id: replacement
+    attributes:
+      label: New official URL, if the game moved
+      placeholder: https://example.com/play

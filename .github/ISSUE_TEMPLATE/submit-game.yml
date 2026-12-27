@@ -1,0 +1,65 @@
+name: Suggest a game
+description: Share a game that runs directly in a browser.
+title: "[Game] "
+body:
+  - type: input
+    id: game
+    attributes:
+      label: Game title
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Direct play URL
+      description: Link to the game itself, not a short URL or download page.
+      placeholder: https://example.com/play
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator or studio
+      description: Include a credit link if available. If this is your game, tell us!
+    validations:
+      required: true
+  - type: dropdown
+    id: genre
+    attributes:
+      label: Main genre
+      options:
+        - Arcade
+        - Exploration
+        - Open world
+        - Racing
+        - Shooters and survival
+        - Other (suggest a genre below)
+    validations:
+      required: true
+  - type: input
+    id: pitch
+    attributes:
+      label: What does the player do?
+      description: Give us one sentence we can use in the list.
+      placeholder: Race miniature cars across a picnic table.
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Extra details
+      description: Include player count, devices, sign-in requirements, a new genre, or a source link if known. For vibe-coded games, link to the creator’s post or devlog.
+  - type: textarea
+    id: preview
+    attributes:
+      label: Preview
+      description: Link to an official cover image or attach a screenshot you have permission to share.
+  - type: checkboxes
+    id: checks
+    attributes:
+      label: Before submitting
+      options:
+        - label: I played this game in a browser without a separate install.
+          required: true
+        - label: I checked the list and open issues for duplicates.
+          required: true
