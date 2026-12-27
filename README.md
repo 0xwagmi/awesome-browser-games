@@ -23,7 +23,7 @@
 
 ### Exploration
 
-- [Alhambra](https://alhambra.lazaroes.com/en/) — Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · [Source: X](https://x.com/_dlazaro/status/2136116146621362510) · [Preview](assets/alhambra.jpg)
+- [Alhambra](https://alhambra.lazaroes.com/en/) — Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · [![Source: X](assets/icons/x.svg)](https://x.com/_dlazaro/status/2136116146621362510 "Original post on X") · [Preview](assets/alhambra.jpg)
 - [Bisāt](https://bisat.pages.dev/) — Take a flying carpet for a spin. Use `WASD` to steer and `Space` to rise.
 - [Slopwater](https://games.tslop.org/slopwater/) — Follow sonar to sunken ruins in a tiny submarine. [Preview](assets/slopwater.jpg)
 
@@ -52,9 +52,14 @@ Choose **Issues → New issue → Suggest a game** or send a pull request. Games
 
 - Include the direct play link, creator credit, and one sentence about what the player does.
 - Add the entry alphabetically under its main genre. Include player counts or device support when known.
-- If the game explores a real place, add its country (e.g. 🇪🇸 Spain). If you found it on social media, link the original post as `[Source: X](URL)`, `[Source: Reddit](URL)`, or the relevant platform.
+- If the game explores a real place, add its country (e.g. 🇪🇸 Spain). If you know the original social post, link it using the platform icon: ![X](assets/icons/x.svg) X or ![Reddit](assets/icons/reddit.svg) Reddit. For other platforms, use a text link.
 - For vibe-coded games, link to a creator post or devlog about how they built it.
 - For a featured pick, include an official preview image link or a screenshot you have permission to share.
+
+<!-- Source icons from Simple Icons. Replace URL with the original post, or omit if unknown.
+[![Source: X](assets/icons/x.svg)](URL "Original post on X")
+[![Source: Reddit](assets/icons/reddit.svg)](URL "Original post on Reddit")
+-->
 
 Dead link or game won’t load? Choose **Issues → New issue → Report a broken game**. If the game moved, include its new official URL.
 
