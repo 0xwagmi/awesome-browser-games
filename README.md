@@ -23,6 +23,7 @@
 
 ### Exploration
 
+- [Alhambra](https://alhambra.lazaroes.com/en/) — Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · [Source: X](https://x.com/_dlazaro/status/2136116146621362510) · [Preview](assets/alhambra.jpg)
 - [Bisāt](https://bisat.pages.dev/) — Take a flying carpet for a spin. Use `WASD` to steer and `Space` to rise.
 - [Slopwater](https://games.tslop.org/slopwater/) — Follow sonar to sunken ruins in a tiny submarine. [Preview](assets/slopwater.jpg)
 
@@ -51,6 +52,7 @@ Choose **Issues → New issue → Suggest a game** or send a pull request. Games
 
 - Include the direct play link, creator credit, and one sentence about what the player does.
 - Add the entry alphabetically under its main genre. Include player counts or device support when known.
+- If the game explores a real place, add its country (e.g. 🇪🇸 Spain). If you found it on social media, link the original post as `[Source: X](URL)`, `[Source: Reddit](URL)`, or the relevant platform.
 - For vibe-coded games, link to a creator post or devlog about how they built it.
 - For a featured pick, include an official preview image link or a screenshot you have permission to share.
 

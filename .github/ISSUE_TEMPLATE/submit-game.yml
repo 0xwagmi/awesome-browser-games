@@ -44,6 +44,17 @@ body:
       placeholder: Race miniature cars across a picnic table.
     validations:
       required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country featured in the game
+      description: For games set in real places, name the country you explore.
+      placeholder: Spain
+  - type: input
+    id: social
+    attributes:
+      label: Original social post
+      description: If you found the game on X, Reddit, or another platform, paste the direct post URL.
   - type: textarea
     id: details
     attributes:
