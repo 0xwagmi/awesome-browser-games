@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-12-28-x-browser-games-01",
+    "collected_at": "2026-12-28T07:01:00Z",
+    "query": "browser games released this month -filter:replies"
+  },
+  "candidates": [
+    {
+      "name": "Summer Ride",
+      "url": "https://bravekingame.com/summer-ride/",
+      "description": "Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake in your browser.",
+      "category": "racing",
+      "category_note": null,
+      "tags": [],
+      "players": null,
+      "countries": [],
+      "credit": null,
+      "preview_url": "https://bravekingame.com/summer-ride/lake.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/nicky_tengku/status/2137191729069772904",
+        "author_handle": "@nicky_tengku",
+        "role": "discovery",
+        "posted_at": null
+      },
+      "vibecoded": null,
+      "notes": "Discovery post. Creator not confirmed."
+    }
+  ]
+}
