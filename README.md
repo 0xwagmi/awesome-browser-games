@@ -19,34 +19,89 @@
 
 ### Arcade
 
-- [PULP](https://playpulp.vercel.app/) — Slice fruit with a katana in first person. 60 seconds; watch out for the bombs. [<img src="assets/pulp.jpg" width="80" height="42" alt="Play this game">](https://playpulp.vercel.app/)
-- [Wrong Way Chicken](https://wrongwaychicken.ohscene.com/) — Dodge oncoming traffic on a wet motorway. You’re the chicken. [<img src="assets/wrong-way-chicken.jpg" width="80" height="42" alt="Play this game">](https://wrongwaychicken.ohscene.com/)
+<table>
+<tr>
+<td width="156"><a href="https://playpulp.vercel.app/"><img src="assets/thumbnails/pulp.jpg" width="144" height="81" alt="PULP preview"></a></td>
+<td><h3><a href="https://playpulp.vercel.app/">PULP</a></h3>Slice fruit with a katana in first person. 60 seconds; watch out for the bombs.</td>
+</tr>
+<tr>
+<td width="156"><a href="https://wrongwaychicken.ohscene.com/"><img src="assets/thumbnails/wrong-way-chicken.jpg" width="144" height="81" alt="Wrong Way Chicken preview"></a></td>
+<td><h3><a href="https://wrongwaychicken.ohscene.com/">Wrong Way Chicken</a></h3>Dodge oncoming traffic on a wet motorway. You’re the chicken.</td>
+</tr>
+</table>
 
 ### Exploration
 
-- [Alhambra](https://alhambra.lazaroes.com/en/) — Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · [![Source: X](assets/icons/x.svg)](https://x.com/_dlazaro/status/2136116146621362510 "Original post on X") · [<img src="assets/alhambra.jpg" width="80" height="42" alt="Play this game">](https://alhambra.lazaroes.com/en/)
-- [Bisāt](https://bisat.pages.dev/) — Take a flying carpet for a spin. Use `WASD` to steer and `Space` to rise.
-- [Slopwater](https://games.tslop.org/slopwater/) — Follow sonar to sunken ruins in a tiny submarine. [<img src="assets/slopwater.jpg" width="80" height="42" alt="Play this game">](https://games.tslop.org/slopwater/)
+<table>
+<tr>
+<td width="156"><a href="https://alhambra.lazaroes.com/en/"><img src="assets/thumbnails/alhambra.jpg" width="144" height="81" alt="Alhambra preview"></a></td>
+<td><h3><a href="https://alhambra.lazaroes.com/en/">Alhambra</a></h3>Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · [![Source: X](assets/icons/x.svg)](https://x.com/_dlazaro/status/2136116146621362510 "Original post on X")</td>
+</tr>
+<tr>
+<td width="156"><a href="https://bisat.pages.dev/"><img src="assets/thumbnails/bisat.jpg" width="144" height="81" alt="Bisāt preview"></a></td>
+<td><h3><a href="https://bisat.pages.dev/">Bisāt</a></h3>Take a flying carpet for a spin. Use `WASD` to steer and `Space` to rise.</td>
+</tr>
+<tr>
+<td width="156"><a href="https://games.tslop.org/slopwater/"><img src="assets/thumbnails/slopwater.jpg" width="144" height="81" alt="Slopwater preview"></a></td>
+<td><h3><a href="https://games.tslop.org/slopwater/">Slopwater</a></h3>Follow sonar to sunken ruins in a tiny submarine.</td>
+</tr>
+</table>
 
 ### Open world
 
-- [Vice City Online](https://vco.wtf/) — Race friends, pull off stunts, and lose the cops in an ’80s beach city. `Multiplayer`
+<table>
+<tr>
+<td width="156"><a href="https://vco.wtf/"><img src="assets/thumbnails/vice-city-online.jpg" width="144" height="81" alt="Vice City Online preview"></a></td>
+<td><h3><a href="https://vco.wtf/">Vice City Online</a></h3>Race friends, pull off stunts, and lose the cops in an ’80s beach city. `Multiplayer`</td>
+</tr>
+</table>
 
 ### Racing
 
-- [Formula Blood](https://formula-blood.vercel.app/) — Chase a championship across five circuits in a field of 20 cars. `Desktop & mobile`
-- [Miettes](https://miettes.freudix.studio/) — Race miniature cars around giant obstacles on a picnic table. `1–6 players` [<img src="assets/miettes.jpg" width="80" height="42" alt="Play this game">](https://miettes.freudix.studio/)
-- [Rain Stage VIII](https://rain-stage-viii.dsaroha231.workers.dev/) — Race your best ghost on a 6 km motorcycle rally. `Time trial`
-- [Summer Ride](https://bravekingame.com/summer-ride/) — Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake. Free in your browser. [![Source: X](assets/icons/x.svg)](https://x.com/nicky_tengku/status/2137191729069772904 "Original post on X") [<img src="assets/summer-ride.jpg" width="80" height="42" alt="Play this game">](https://bravekingame.com/summer-ride/)
+<table>
+<tr>
+<td width="156"><a href="https://formula-blood.vercel.app/"><img src="assets/thumbnails/formula-blood.jpg" width="144" height="81" alt="Formula Blood preview"></a></td>
+<td><h3><a href="https://formula-blood.vercel.app/">Formula Blood</a></h3>Chase a championship across five circuits in a field of 20 cars. `Desktop & mobile`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://miettes.freudix.studio/"><img src="assets/thumbnails/miettes.jpg" width="144" height="81" alt="Miettes preview"></a></td>
+<td><h3><a href="https://miettes.freudix.studio/">Miettes</a></h3>Race miniature cars around giant obstacles on a picnic table. `1–6 players`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://rain-stage-viii.dsaroha231.workers.dev/"><img src="assets/thumbnails/rain-stage-viii.jpg" width="144" height="81" alt="Rain Stage VIII preview"></a></td>
+<td><h3><a href="https://rain-stage-viii.dsaroha231.workers.dev/">Rain Stage VIII</a></h3>Race your best ghost on a 6 km motorcycle rally. `Time trial`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://bravekingame.com/summer-ride/"><img src="assets/thumbnails/summer-ride.jpg" width="144" height="81" alt="Summer Ride preview"></a></td>
+<td><h3><a href="https://bravekingame.com/summer-ride/">Summer Ride</a></h3>Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake. Free in your browser. [![Source: X](assets/icons/x.svg)](https://x.com/nicky_tengku/status/2137191729069772904 "Original post on X")</td>
+</tr>
+</table>
 
 ### Shooters and survival
 
-- [OpenIGI](https://openigi.com/) — Revisit the original Project I.G.I. and I.G.I. 2 campaigns. `Browser port` `Online co-op`
-- [Survive The Night](https://survivethenightgame.com/) — Scavenge by day, hold off zombies at night, and fix the getaway car. `1–16 players`
+<table>
+<tr>
+<td width="156"><a href="https://openigi.com/"><img src="assets/thumbnails/openigi.jpg" width="144" height="81" alt="OpenIGI preview"></a></td>
+<td><h3><a href="https://openigi.com/">OpenIGI</a></h3>Revisit the original Project I.G.I. and I.G.I. 2 campaigns. `Browser port` `Online co-op`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://survivethenightgame.com/"><img src="assets/thumbnails/survive-the-night.jpg" width="144" height="81" alt="Survive The Night preview"></a></td>
+<td><h3><a href="https://survivethenightgame.com/">Survive The Night</a></h3>Scavenge by day, hold off zombies at night, and fix the getaway car. `1–16 players`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"><img src="assets/thumbnails/portrait-orbit.jpg" width="144" height="81" alt="PortraitOrbit preview"></a></td>
+<td><h3><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio">PortraitOrbit</a></h3>Animate a 3D portrait in your browser. By rafaelcaricio.</td>
+</tr>
+</table>
 
 ## Browser experiments
 
-- [PortraitOrbit](https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio) — Animate a 3D portrait in your browser. By rafaelcaricio. [<img src="assets/portrait-orbit.jpg" width="80" height="42" alt="Play this game">](https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio)
+<table>
+<tr>
+<td width="156"><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"><img src="assets/thumbnails/portrait-orbit.jpg" width="144" height="81" alt="PortraitOrbit preview"></a></td>
+<td><h3><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio">PortraitOrbit</a></h3>Animate a 3D portrait in your browser. By rafaelcaricio.</td>
+</tr>
+</table>
 
 ## Submit a game
 
