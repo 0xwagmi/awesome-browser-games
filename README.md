@@ -21,6 +21,10 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://bodycam.chirostudio.xyz/"><img src="assets/thumbnails/sanatorium.jpg" width="144" height="81" alt="Sanatorium preview"></a></td>
+<td><h3><a href="https://bodycam.chirostudio.xyz/">Sanatorium</a></h3>Bodycam-style first-person shooter with AI teammates. Choose a day or night match on the Sanatorium map.</td>
+</tr>
+<tr>
 <td width="156"><a href="https://playpulp.vercel.app/"><img src="assets/thumbnails/pulp.jpg" width="144" height="81" alt="PULP preview"></a></td>
 <td><h3><a href="https://playpulp.vercel.app/">PULP</a></h3>Slice fruit with a katana in first person. 60 seconds; watch out for the bombs.</td>
 </tr>
