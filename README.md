@@ -95,6 +95,7 @@
 <tr>
 <td width="156"><a href="https://survivethenightgame.com/"><img src="assets/thumbnails/survive-the-night.jpg" width="144" height="81" alt="Survive The Night preview"></a></td>
 <td><h3><a href="https://survivethenightgame.com/">Survive The Night</a></h3>Scavenge by day, hold off zombies at night, and fix the getaway car. `1–16 players`</td>
+</tr>
 </table>
 
 ## Browser experiments
