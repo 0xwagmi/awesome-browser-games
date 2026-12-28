@@ -35,7 +35,7 @@
 <table>
 <tr>
 <td width="156"><a href="https://alhambra.lazaroes.com/en/"><img src="assets/thumbnails/alhambra.jpg" width="144" height="81" alt="Alhambra preview"></a></td>
-<td><h3><a href="https://alhambra.lazaroes.com/en/">Alhambra</a></h3>Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · [![Source: X](assets/icons/x.svg)](https://x.com/_dlazaro/status/2136116146621362510 "Original post on X")</td>
+<td><h3><a href="https://alhambra.lazaroes.com/en/">Alhambra</a></h3>Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · <a title="Original post on X" href="https://x.com/_dlazaro/status/2136116146621362510"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://bisat.pages.dev/"><img src="assets/thumbnails/bisat.jpg" width="144" height="81" alt="Bisāt preview"></a></td>
@@ -73,7 +73,7 @@
 </tr>
 <tr>
 <td width="156"><a href="https://bravekingame.com/summer-ride/"><img src="assets/thumbnails/summer-ride.jpg" width="144" height="81" alt="Summer Ride preview"></a></td>
-<td><h3><a href="https://bravekingame.com/summer-ride/">Summer Ride</a></h3>Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake. Free in your browser. [![Source: X](assets/icons/x.svg)](https://x.com/nicky_tengku/status/2137191729069772904 "Original post on X")</td>
+<td><h3><a href="https://bravekingame.com/summer-ride/">Summer Ride</a></h3>Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake. Free in your browser. <a title="Original post on X" href="https://x.com/nicky_tengku/status/2137191729069772904"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
@@ -109,13 +109,13 @@ Choose **Issues → New issue → Suggest a game** or send a pull request. Games
 
 - Include the direct play link, creator credit, and one sentence about what the player does.
 - Add the entry alphabetically under its main genre. Include player counts or device support when known.
-- If the game explores a real place, add its country (e.g. 🇪🇸 Spain). If you know the original social post, link it using the platform icon: ![X](assets/icons/x.svg) X or ![Reddit](assets/icons/reddit.svg) Reddit. For other platforms, use a text link.
+- If the game explores a real place, add its country (e.g. 🇪🇸 Spain). If you know the original social post, link it using the platform icon: the X or Reddit source icon. For other platforms, use a text link.
 - For vibe-coded games, link to a creator post or devlog about how they built it.
 - For a featured pick, include an official preview image link or a screenshot you have permission to share.
 
 <!-- Source icons from Simple Icons. Replace URL with the original post, or omit if unknown.
-[![Source: X](assets/icons/x.svg)](URL "Original post on X")
-[![Source: Reddit](assets/icons/reddit.svg)](URL "Original post on Reddit")
+<a title="Original post on X" href="URL"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a>
+<a title="Original post on Reddit" href="URL"><img src="assets/icons/reddit.png" width="16" height="16" alt="Reddit source" align="absmiddle"></a>
 -->
 
 Dead link or game won’t load? Choose **Issues → New issue → Report a broken game**. If the game moved, include its new official URL.
