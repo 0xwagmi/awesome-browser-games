@@ -64,6 +64,10 @@
 <td><h3><a href="https://formula-blood.vercel.app/">Formula Blood</a></h3>Chase a championship across five circuits in a field of 20 cars. `Desktop & mobile`</td>
 </tr>
 <tr>
+<td width="156"><a href="https://furka.alexmichael.net/"><img src="assets/thumbnails/high-pass.jpg" width="144" height="81" alt="High Pass preview"></a></td>
+<td><h3><a href="https://furka.alexmichael.net/">High Pass</a></h3>Drive a Porsche 930, Aston Martin DB5, or Lamborghini Miura over real mountain roads in Switzerland and France. 🇨🇭 Switzerland · 🇫🇷 France</td>
+</tr>
+<tr>
 <td width="156"><a href="https://miettes.freudix.studio/"><img src="assets/thumbnails/miettes.jpg" width="144" height="81" alt="Miettes preview"></a></td>
 <td><h3><a href="https://miettes.freudix.studio/">Miettes</a></h3>Race miniature cars around giant obstacles on a picnic table. `1–6 players`</td>
 </tr>
@@ -87,11 +91,6 @@
 <tr>
 <td width="156"><a href="https://survivethenightgame.com/"><img src="assets/thumbnails/survive-the-night.jpg" width="144" height="81" alt="Survive The Night preview"></a></td>
 <td><h3><a href="https://survivethenightgame.com/">Survive The Night</a></h3>Scavenge by day, hold off zombies at night, and fix the getaway car. `1–16 players`</td>
-</tr>
-<tr>
-<td width="156"><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"><img src="assets/thumbnails/portrait-orbit.jpg" width="144" height="81" alt="PortraitOrbit preview"></a></td>
-<td><h3><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio">PortraitOrbit</a></h3>Animate a 3D portrait in your browser. By rafaelcaricio.</td>
-</tr>
 </table>
 
 ## Browser experiments
