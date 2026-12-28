@@ -19,6 +19,7 @@
 
 ### Arcade
 
+- [PULP](https://playpulp.vercel.app/) — Slice fruit with a katana in first person. 60 seconds; watch out for the bombs. [Preview](assets/pulp.jpg)
 - [Wrong Way Chicken](https://wrongwaychicken.ohscene.com/) — Dodge oncoming traffic on a wet motorway. You’re the chicken. [Preview](assets/wrong-way-chicken.jpg)
 
 ### Exploration
