@@ -11,7 +11,7 @@
 
 ## Contents
 
-**Games:** [Arcade](#arcade) · [Exploration](#exploration) · [Open world](#open-world) · [Racing](#racing) · [Shooters & survival](#shooters-and-survival)
+**Games:** [Arcade](#arcade) · [Collections](#collections) · [Exploration](#exploration) · [Open world](#open-world) · [Puzzle](#puzzle) · [Racing](#racing) · [Shooters & survival](#shooters-and-survival)
 
 **More:** [Browser experiments](#browser-experiments) · [Submit a game](#submit-a-game)
 
@@ -21,16 +21,37 @@
 
 <table>
 <tr>
-<td width="156"><a href="https://bodycam.chirostudio.xyz/"><img src="assets/thumbnails/sanatorium.jpg" width="144" height="81" alt="Sanatorium preview"></a></td>
-<td><h3><a href="https://bodycam.chirostudio.xyz/">Sanatorium</a></h3>Bodycam-style first-person shooter with AI teammates. Choose a day or night match on the Sanatorium map.</td>
+<td width="156"><a href="https://dbohdan.github.io/glider/"><img src="assets/thumbnails/glider.jpg" width="144" height="81" alt="Glider 4.0 preview"></a></td>
+<td><h3><a href="https://dbohdan.github.io/glider/">Glider 4.0</a></h3>Guide a paper glider through John Calhoun’s 1991 Mac classic, ported from Pascal to TypeScript. `Browser port` <a title="Original post on X" href="https://x.com/SupersocksIntel/status/2115135605336400381"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://playpulp.vercel.app/"><img src="assets/thumbnails/pulp.jpg" width="144" height="81" alt="PULP preview"></a></td>
 <td><h3><a href="https://playpulp.vercel.app/">PULP</a></h3>Slice fruit with a katana in first person. 60 seconds; watch out for the bombs.</td>
 </tr>
 <tr>
+<td width="156"><a href="https://bodycam.chirostudio.xyz/"><img src="assets/thumbnails/sanatorium.jpg" width="144" height="81" alt="Sanatorium preview"></a></td>
+<td><h3><a href="https://bodycam.chirostudio.xyz/">Sanatorium</a></h3>Bodycam-style first-person shooter with AI teammates. Choose a day or night match on the Sanatorium map.</td>
+</tr>
+<tr>
+<td width="156"><a href="https://spaceslider.8d.lt/"><img src="assets/thumbnails/space-slider.jpg" width="144" height="81" alt="Space Slider preview"></a></td>
+<td><h3><a href="https://spaceslider.8d.lt/">Space Slider</a></h3>Pilot a rocket through drifting asteroids. A Java game the author made at 14, ported to the browser. `Browser port` <a title="Original post on X" href="https://x.com/8d_lt/status/2123715676686966958"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://superman.futurepr0n.com/"><img src="assets/thumbnails/superman.jpg" width="144" height="81" alt="Superman (N64) preview"></a></td>
+<td><h3><a href="https://superman.futurepr0n.com/">Superman (N64)</a></h3>A WebAssembly port of Superman for the N64. Bring your own Superman (USA) ROM. `Own ROM` `Browser port` <a title="Original post on X" href="https://x.com/futurepr0n/status/2128571622781247826"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://wrongwaychicken.ohscene.com/"><img src="assets/thumbnails/wrong-way-chicken.jpg" width="144" height="81" alt="Wrong Way Chicken preview"></a></td>
 <td><h3><a href="https://wrongwaychicken.ohscene.com/">Wrong Way Chicken</a></h3>Dodge oncoming traffic on a wet motorway. You’re the chicken.</td>
+</tr>
+</table>
+
+### Collections
+
+<table>
+<tr>
+<td width="156"><a href="https://lucasmeijer.com/"><img src="assets/thumbnails/lucas-meijer.jpg" width="144" height="81" alt="Lucas Meijer’s Games preview"></a></td>
+<td><h3><a href="https://lucasmeijer.com/">Lucas Meijer’s Games</a></h3>About 20 games Lucas Meijer made 25 years ago, decompiled from x86 assembly and Shockwave and playable on one zoomable canvas. `Collection` <a title="Original post on X" href="https://x.com/lucasmeijer/status/2132872739954303213"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
@@ -60,6 +81,15 @@
 </tr>
 </table>
 
+### Puzzle
+
+<table>
+<tr>
+<td width="156"><a href="https://opentim.net/"><img src="assets/thumbnails/opentim.jpg" width="144" height="81" alt="OpenTIM preview"></a></td>
+<td><h3><a href="https://opentim.net/">OpenTIM</a></h3>Build machines from springs, bridges, and lasers across 100 new puzzles, or make your own in a web port of The Incredible Machine. `Browser port` `Puzzle builder` <a title="Original post on X" href="https://x.com/rogerdickey/status/2122797161142264244"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+</table>
+
 ### Racing
 
 <table>
@@ -76,6 +106,10 @@
 <td><h3><a href="https://miettes.freudix.studio/">Miettes</a></h3>Race miniature cars around giant obstacles on a picnic table. `1–6 players`</td>
 </tr>
 <tr>
+<td width="156"><a href="https://nfsu2.xyz/"><img src="assets/thumbnails/nfs-underground-2.jpg" width="144" height="81" alt="Need for Speed: Underground 2 preview"></a></td>
+<td><h3><a href="https://nfsu2.xyz/">Need for Speed: Underground 2</a></h3>Race and free-roam in Underground 2 in your browser, with online play and cloud saves. Fan project. `Multiplayer` `Browser port` <a title="Original post on X" href="https://x.com/jurlycat/status/2119054012075098338"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://rain-stage-viii.dsaroha231.workers.dev/"><img src="assets/thumbnails/rain-stage-viii.jpg" width="144" height="81" alt="Rain Stage VIII preview"></a></td>
 <td><h3><a href="https://rain-stage-viii.dsaroha231.workers.dev/">Rain Stage VIII</a></h3>Race your best ghost on a 6 km motorcycle rally. `Time trial`</td>
 </tr>
@@ -89,12 +123,28 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://bf1942.pieter.com/"><img src="assets/thumbnails/battlefield-1942.jpg" width="144" height="81" alt="Battlefield 1942 preview"></a></td>
+<td><h3><a href="https://bf1942.pieter.com/">Battlefield 1942</a></h3>Play the free 2002 Tobruk demo recompiled to WebAssembly, with online co-op and bots. `Multiplayer` `Browser port` <a title="Original post on X" href="https://x.com/levelsio/status/2117374984192512391"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://doom.pieter.com/"><img src="assets/thumbnails/doom-multiplayer.jpg" width="144" height="81" alt="DOOM Multiplayer preview"></a></td>
+<td><h3><a href="https://doom.pieter.com/">DOOM Multiplayer</a></h3>DOOM II deathmatch and capture the flag in the browser, powered by Odamex on WebAssembly. `Multiplayer` `Browser port` <a title="Original post on X" href="https://x.com/levelsio/status/2108218387474100370"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://fenrir-wolves.enrir-eb-uild.workers.dev/"><img src="assets/thumbnails/fenrir.jpg" width="144" height="81" alt="FENRIR preview"></a></td>
+<td><h3><a href="https://fenrir-wolves.enrir-eb-uild.workers.dev/">FENRIR</a></h3>Shoot the armor off silver wolves, then take on the giant Fenrir boss in a browser boss fight. `Browser port` <a title="Original post on X" href="https://x.com/ice_n_game/status/2134658081493860627"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://openigi.com/"><img src="assets/thumbnails/openigi.jpg" width="144" height="81" alt="OpenIGI preview"></a></td>
 <td><h3><a href="https://openigi.com/">OpenIGI</a></h3>Revisit the original Project I.G.I. and I.G.I. 2 campaigns. `Browser port` `Online co-op`</td>
 </tr>
 <tr>
 <td width="156"><a href="https://survivethenightgame.com/"><img src="assets/thumbnails/survive-the-night.jpg" width="144" height="81" alt="Survive The Night preview"></a></td>
 <td><h3><a href="https://survivethenightgame.com/">Survive The Night</a></h3>Scavenge by day, hold off zombies at night, and fix the getaway car. `1–16 players`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://tboi.online/"><img src="assets/thumbnails/binding-of-isaac.jpg" width="144" height="81" alt="The Binding of Isaac: Repentance+ preview"></a></td>
+<td><h3><a href="https://tboi.online/">The Binding of Isaac: Repentance+</a></h3>Unofficial browser port of the full Repentance+ with mods, gamepad, and touch controls. `Browser port` <a title="Original post on X" href="https://x.com/chiikabu/status/2107367822330679351"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
@@ -104,6 +154,10 @@
 <tr>
 <td width="156"><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio"><img src="assets/thumbnails/portrait-orbit.jpg" width="144" height="81" alt="PortraitOrbit preview"></a></td>
 <td><h3><a href="https://huggingface.co/spaces/rafaelcaricio/portrait-acting-studio">PortraitOrbit</a></h3>Animate a 3D portrait in your browser. By rafaelcaricio.</td>
+</tr>
+<tr>
+<td width="156"><a href="https://tabstationtoo.github.io/TabStationToo/"><img src="assets/thumbnails/tabstationtoo.jpg" width="144" height="81" alt="TabStationToo preview"></a></td>
+<td><h3><a href="https://tabstationtoo.github.io/TabStationToo/">TabStationToo</a></h3>Run PCSX2, the PlayStation 2 emulator, in a browser tab. Bring your own BIOS and disc images. <a title="Original post on X" href="https://x.com/YousriIG/status/2114645100995424307"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 

@@ -29,8 +29,10 @@ body:
       label: Main genre
       options:
         - Arcade
+        - Collections
         - Exploration
         - Open world
+        - Puzzle
         - Racing
         - Shooters and survival
         - Other (suggest a genre below)

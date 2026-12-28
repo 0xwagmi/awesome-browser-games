@@ -31,7 +31,7 @@
           },
           "description": { "type": "string", "minLength": 20, "maxLength": 240 },
           "category": {
-            "enum": ["arcade", "exploration", "open-world", "racing", "shooters-survival", "other"]
+            "enum": ["arcade", "collections", "exploration", "open-world", "puzzle", "racing", "shooters-survival", "other"]
           },
           "category_note": { "type": ["string", "null"], "maxLength": 80 },
           "tags": {
