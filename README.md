@@ -11,7 +11,7 @@
 
 ## Contents
 
-**Games:** [Arcade](#arcade) · [Collections](#collections) · [Exploration](#exploration) · [Open world](#open-world) · [Puzzle](#puzzle) · [Racing](#racing) · [Shooters & survival](#shooters-and-survival)
+**Games:** [Arcade](#arcade) · [Collections](#collections) · [Exploration](#exploration) · [Open world](#open-world) · [Puzzle](#puzzle) · [Racing](#racing) · [Shooters & survival](#shooters-and-survival) · [Sports](#sports)
 
 **More:** [Browser experiments](#browser-experiments) · [Submit a game](#submit-a-game)
 
@@ -23,6 +23,14 @@
 <tr>
 <td width="156"><a href="https://dbohdan.github.io/glider/"><img src="assets/thumbnails/glider.jpg" width="144" height="81" alt="Glider 4.0 preview"></a></td>
 <td><h3><a href="https://dbohdan.github.io/glider/">Glider 4.0</a></h3>Guide a paper glider through John Calhoun’s 1991 Mac classic, ported from Pascal to TypeScript. `Browser port` <a title="Original post on X" href="https://x.com/SupersocksIntel/status/2115135605336400381"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://lumhop.com/games/goatkicker"><img src="assets/thumbnails/goat-kicker.jpg" width="144" height="81" alt="Goat Kicker preview"></a></td>
+<td><h3><a href="https://lumhop.com/games/goatkicker">Goat Kicker</a></h3>Ride a mountain goat down an endless alpine ridge, jumping gaps and kicking other goats. `Desktop & mobile` <a title="Original post on X" href="https://x.com/offsyntax/status/2135464555870290047"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://openspidey.com/"><img src="assets/thumbnails/openspidey.jpg" width="144" height="81" alt="OpenSpidey preview"></a></td>
+<td><h3><a href="https://openspidey.com/">OpenSpidey</a></h3>Swing, shoot webs, and fight through Spider-Man (2000) or the experimental Spider-Man 2: Enter Electro. `Browser port` `Desktop & mobile` <a title="Original post on X" href="https://x.com/TheEmporium83/status/2135796970102858063"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://playpulp.vercel.app/"><img src="assets/thumbnails/pulp.jpg" width="144" height="81" alt="PULP preview"></a></td>
@@ -39,6 +47,10 @@
 <tr>
 <td width="156"><a href="https://superman.futurepr0n.com/"><img src="assets/thumbnails/superman.jpg" width="144" height="81" alt="Superman (N64) preview"></a></td>
 <td><h3><a href="https://superman.futurepr0n.com/">Superman (N64)</a></h3>A WebAssembly port of Superman for the N64. Bring your own Superman (USA) ROM. `Own ROM` `Browser port` <a title="Original post on X" href="https://x.com/futurepr0n/status/2128571622781247826"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://webclonk.com/"><img src="assets/thumbnails/webclonk.jpg" width="144" height="81" alt="WebClonk preview"></a></td>
+<td><h3><a href="https://webclonk.com/">WebClonk</a></h3>Dig for gold, build settlements, and fight with a crew of Clonks, alone or online. `Browser port` `Multiplayer` <a title="Original post on X" href="https://x.com/wilmers_dorf/status/2136594775918924062"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://wrongwaychicken.ohscene.com/"><img src="assets/thumbnails/wrong-way-chicken.jpg" width="144" height="81" alt="Wrong Way Chicken preview"></a></td>
@@ -63,8 +75,20 @@
 <td><h3><a href="https://alhambra.lazaroes.com/en/">Alhambra</a></h3>Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · <a title="Original post on X" href="https://x.com/_dlazaro/status/2136116146621362510"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
+<td width="156"><a href="https://ash-in-shibuya.vercel.app/"><img src="assets/thumbnails/ash-in-shibuya.jpg" width="144" height="81" alt="Ash in Shibuya preview"></a></td>
+<td><h3><a href="https://ash-in-shibuya.vercel.app/">Ash in Shibuya</a></h3>Walk Shibuya Crossing at night, ride the train, or race rivals on the expressway. 🇯🇵 Japan `Multiplayer` <a title="Original post on X" href="https://x.com/Ash700461187134/status/2135347156953571417"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://bisat.pages.dev/"><img src="assets/thumbnails/bisat.jpg" width="144" height="81" alt="Bisāt preview"></a></td>
 <td><h3><a href="https://bisat.pages.dev/">Bisāt</a></h3>Take a flying carpet for a spin. Use `WASD` to steer and `Space` to rise.</td>
+</tr>
+<tr>
+<td width="156"><a href="https://www.spawn.co/@spawn/earth-modded"><img src="assets/thumbnails/earth-modded.jpg" width="144" height="81" alt="earth (modded) preview"></a></td>
+<td><h3><a href="https://www.spawn.co/@spawn/earth-modded">earth (modded)</a></h3>Wander real streets around the planet, from alpine snowfields to coastal towns, as the ground, plants, and buildings change. `Multiplayer` <a title="Original post on X" href="https://x.com/EarthModded/status/2135405013111369894"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://drive.instant.rw/"><img src="assets/thumbnails/kigali-drive.jpg" width="144" height="81" alt="Kigali Drive preview"></a></td>
+<td><h3><a href="https://drive.instant.rw/">Kigali Drive</a></h3>Drive a car along real streets in Kigali, from the Convention Centre toward Amahoro Stadium. 🇷🇼 Rwanda <a title="Original post on X" href="https://x.com/troywrlds/status/2135414379407442252"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://games.tslop.org/slopwater/"><img src="assets/thumbnails/slopwater.jpg" width="144" height="81" alt="Slopwater preview"></a></td>
@@ -76,6 +100,18 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://radar-normativo.com.mx/cdmx-roam/"><img src="assets/thumbnails/cdmx-roam.jpg" width="144" height="81" alt="CDMX Roam preview"></a></td>
+<td><h3><a href="https://radar-normativo.com.mx/cdmx-roam/">CDMX Roam</a></h3>Explore Mexico City on foot or by vehicle, or take a first shift delivering food by motorcycle. 🇲🇽 Mexico <a title="Original post on X" href="https://x.com/QuetzalRG/status/2136608170965414009"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://haetori-living.spaces-current.workers.dev/"><img src="assets/thumbnails/haetori-spider-3.jpg" width="144" height="81" alt="Haetori Spider 3 preview"></a></td>
+<td><h3><a href="https://haetori-living.spaces-current.workers.dev/">Haetori Spider 3</a></h3>Live as a 1.2 cm jumping spider in Kichijōji, hunting flies among real buildings, trains, and Inokashira Park. 🇯🇵 Japan <a title="Original post on X" href="https://x.com/masa_px/status/2137178165562966198"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://shar.harshvirdhaliwal.com/"><img src="assets/thumbnails/simpsons-hit-run.jpg" width="144" height="81" alt="The Simpsons: Hit &amp; Run preview"></a></td>
+<td><h3><a href="https://shar.harshvirdhaliwal.com/">The Simpsons: Hit &amp; Run</a></h3>Explore Springfield on foot and by car with other players on one connected map of the seven levels. `Multiplayer` `Browser port` <a title="Original post on X" href="https://x.com/TheEmporium83/status/2133628925121044493"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://vco.wtf/"><img src="assets/thumbnails/vice-city-online.jpg" width="144" height="81" alt="Vice City Online preview"></a></td>
 <td><h3><a href="https://vco.wtf/">Vice City Online</a></h3>Race friends, pull off stunts, and lose the cops in an ’80s beach city. `Multiplayer`</td>
 </tr>
@@ -84,6 +120,10 @@
 ### Puzzle
 
 <table>
+<tr>
+<td width="156"><a href="https://creator.homerow.club/"><img src="assets/thumbnails/lego-creator.jpg" width="144" height="81" alt="LEGO Creator preview"></a></td>
+<td><h3><a href="https://creator.homerow.club/">LEGO Creator</a></h3>Build with virtual LEGO bricks, then drive through your creations in this unofficial port of the 1998 PC game. `Browser port` `Desktop & mobile` <a title="Original post on X" href="https://x.com/miamislice/status/2136879822051619047"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
 <tr>
 <td width="156"><a href="https://opentim.net/"><img src="assets/thumbnails/opentim.jpg" width="144" height="81" alt="OpenTIM preview"></a></td>
 <td><h3><a href="https://opentim.net/">OpenTIM</a></h3>Build machines from springs, bridges, and lasers across 100 new puzzles, or make your own in a web port of The Incredible Machine. `Browser port` `Puzzle builder` <a title="Original post on X" href="https://x.com/rogerdickey/status/2122797161142264244"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
@@ -114,6 +154,18 @@
 <td><h3><a href="https://rain-stage-viii.dsaroha231.workers.dev/">Rain Stage VIII</a></h3>Race your best ghost on a 6 km motorcycle rally. `Time trial`</td>
 </tr>
 <tr>
+<td width="156"><a href="https://rapid-tide.vercel.app/"><img src="assets/thumbnails/rapid-tide.jpg" width="144" height="81" alt="Rapid Tide preview"></a></td>
+<td><h3><a href="https://rapid-tide.vercel.app/">Rapid Tide</a></h3>Race a powerboat against rival boats, boosting through waves, or take one out for a free ride. <a title="Original post on X" href="https://x.com/CaffinatedAK/status/2137334612825436258"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://opengame.io/g/ndjgzw334r"><img src="assets/thumbnails/riffraff-regatta.jpg" width="144" height="81" alt="Riffraff Regatta preview"></a></td>
+<td><h3><a href="https://opengame.io/g/ndjgzw334r">Riffraff Regatta</a></h3>Sail a racing yacht in first person from Sydney to Hobart, alone or with a crew. 🇦🇺 Australia <a title="Original post on X" href="https://x.com/TR3x3r/status/2134928177839722654"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://shift-riot.pages.dev/"><img src="assets/thumbnails/shift-riot.jpg" width="144" height="81" alt="Shift Riot preview"></a></td>
+<td><h3><a href="https://shift-riot.pages.dev/">Shift Riot</a></h3>Free-roam or race through neon cities and alpine roads, with keyboard or touch controls. `Desktop & mobile` <a title="Original post on X" href="https://x.com/CaffinatedAK/status/2133494429512261704"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://bravekingame.com/summer-ride/"><img src="assets/thumbnails/summer-ride.jpg" width="144" height="81" alt="Summer Ride preview"></a></td>
 <td><h3><a href="https://bravekingame.com/summer-ride/">Summer Ride</a></h3>Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake. Free in your browser. <a title="Original post on X" href="https://x.com/nicky_tengku/status/2137191729069772904"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
@@ -135,8 +187,16 @@
 <td><h3><a href="https://fenrir-wolves.enrir-eb-uild.workers.dev/">FENRIR</a></h3>Shoot the armor off silver wolves, then take on the giant Fenrir boss in a browser boss fight. `Browser port` <a title="Original post on X" href="https://x.com/ice_n_game/status/2134658081493860627"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
+<td width="156"><a href="https://neon.danielfarina.com/"><img src="assets/thumbnails/neon-wars-orbital-strike.jpg" width="144" height="81" alt="Neon Wars: Orbital Strike preview"></a></td>
+<td><h3><a href="https://neon.danielfarina.com/">Neon Wars: Orbital Strike</a></h3>Pilot a combat craft through orbital and planetary missions, firing lasers and missiles. <a title="Original post on X" href="https://x.com/Daniel_Farinax/status/2136794165640048965"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://openigi.com/"><img src="assets/thumbnails/openigi.jpg" width="144" height="81" alt="OpenIGI preview"></a></td>
 <td><h3><a href="https://openigi.com/">OpenIGI</a></h3>Revisit the original Project I.G.I. and I.G.I. 2 campaigns. `Browser port` `Online co-op`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://www.spawn.co/@izkimar/soulgate"><img src="assets/thumbnails/soulgate.jpg" width="144" height="81" alt="Soulgate preview"></a></td>
+<td><h3><a href="https://www.spawn.co/@izkimar/soulgate">Soulgate</a></h3>Move and dodge through swarms while your abilities attack automatically, then collect cards and fight bosses with friends. `Multiplayer` <a title="Original post on X" href="https://x.com/Izkimar/status/2135164356388180388"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://survivethenightgame.com/"><img src="assets/thumbnails/survive-the-night.jpg" width="144" height="81" alt="Survive The Night preview"></a></td>
@@ -145,6 +205,15 @@
 <tr>
 <td width="156"><a href="https://tboi.online/"><img src="assets/thumbnails/binding-of-isaac.jpg" width="144" height="81" alt="The Binding of Isaac: Repentance+ preview"></a></td>
 <td><h3><a href="https://tboi.online/">The Binding of Isaac: Repentance+</a></h3>Unofficial browser port of the full Repentance+ with mods, gamepad, and touch controls. `Browser port` <a title="Original post on X" href="https://x.com/chiikabu/status/2107367822330679351"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+</table>
+
+### Sports
+
+<table>
+<tr>
+<td width="156"><a href="https://cricket07.dhaiwat.com/"><img src="assets/thumbnails/cricket-07.jpg" width="144" height="81" alt="Cricket 07 preview"></a></td>
+<td><h3><a href="https://cricket07.dhaiwat.com/">Cricket 07</a></h3>Bat and bowl in EA Sports Cricket 07, solo against the computer or online against a friend. `Browser port` `Multiplayer` <a title="Original post on X" href="https://x.com/dhaiwat/status/2112483997762863187"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
