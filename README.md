@@ -257,7 +257,7 @@
 </tr>
 <tr>
 <td width="156"><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="assets/thumbnails/saltline.jpg" width="144" height="81" alt="Saltline preview"></a></td>
-<td><h3><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Saltline</a></h3>Fight through a port as a one-shot soldier: cut three uplink relays and reach the boat. <a title="Original post on X" href="https://x.com/felixrieseberg/status/2119925633564463609"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+<td><h3><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Saltline</a></h3>Fight through a port in first person, cut three uplink relays, and reach the boat. <a title="Original post on X" href="https://x.com/felixrieseberg/status/2119925633564463609"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://www.spawn.co/@izkimar/soulgate"><img src="assets/thumbnails/soulgate.jpg" width="144" height="81" alt="Soulgate preview"></a></td>
