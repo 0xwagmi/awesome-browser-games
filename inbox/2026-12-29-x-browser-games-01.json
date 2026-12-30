@@ -1,0 +1,473 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-12-29-x-browser-games-01",
+    "collected_at": "2026-12-30T05:32:04Z",
+    "query": "X posts from Dec 15–29, 2026 (plus creator replies) about browser ports, AI-built and solo games, multiplayer, racing, exploration, open-world, survival and WebGL/WebGPU games; follow-up checks for Cricket 07, Diablo II and Halo 3."
+  },
+  "candidates": [
+    {
+      "name": "Kigali Drive",
+      "url": "https://drive.instant.rw/",
+      "description": "Drive along real streets in Kigali, Rwanda, using keyboard controls, and find your way between landmarks such as the Convention Centre and Amahoro Stadium.",
+      "category": "exploration",
+      "category_note": null,
+      "tags": [
+        "desktop"
+      ],
+      "players": null,
+      "countries": [
+        "RW"
+      ],
+      "credit": {
+        "name": "Thierry Iranzi",
+        "url": "https://x.com/troywrlds"
+      },
+      "preview_url": "https://drive.instant.rw/assets/site/card.c287a5e5.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/troywrlds/status/2135414379407442252",
+        "author_handle": "@troywrlds",
+        "role": "creator",
+        "posted_at": "2026-12-22"
+      },
+      "vibecoded": null,
+      "notes": "The site attributes the city analysis and 3D block construction to an AI swarm. It also offers notifications for separate future desktop and mobile apps."
+    },
+    {
+      "name": "CDMX Roam",
+      "url": "https://radar-normativo.com.mx/cdmx-roam/",
+      "description": "Explore a 3D recreation of Mexico City on foot or by vehicle, delivering food by motorcycle and completing small missions in Spanish or English.",
+      "category": "open-world",
+      "category_note": null,
+      "tags": [
+        "webgl"
+      ],
+      "players": null,
+      "countries": [
+        "MX"
+      ],
+      "credit": {
+        "name": "Quetzali Ramírez Guillen",
+        "url": "https://x.com/QuetzalRG"
+      },
+      "preview_url": "https://radar-normativo.com.mx/cdmx-roam/og-card.jpg?v=922c2c0ee13df935",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/QuetzalRG/status/2136608170965414009",
+        "author_handle": "@QuetzalRG",
+        "role": "creator",
+        "posted_at": "2026-12-25"
+      },
+      "vibecoded": null,
+      "notes": "Requires WebGL 2."
+    },
+    {
+      "name": "earth (modded)",
+      "url": "https://www.spawn.co/@spawn/earth-modded",
+      "description": "Walk around a multiplayer recreation of the real planet, choosing places to visit and watching the landscape, plants, and buildings change between regions.",
+      "category": "exploration",
+      "category_note": null,
+      "tags": [
+        "multiplayer",
+        "webgpu"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "Spawn",
+        "url": "https://www.spawn.co/@spawn"
+      },
+      "preview_url": "https://www.spawn.co/api/og/box?owner=spawn&game=earth-modded&pic=face&k=jm5xbu",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/EarthModded/status/2135405013111369894",
+        "author_handle": "@EarthModded",
+        "role": "creator",
+        "posted_at": "2026-12-22"
+      },
+      "vibecoded": null,
+      "notes": "Spawn says people can play in a browser without signing in. A GPU-less headless browser check could not start the 3D world and suggested the Spawn app."
+    },
+    {
+      "name": "Riffraff Regatta",
+      "url": "https://opengame.io/g/ndjgzw334r",
+      "description": "Sail a racing yacht in first person from Sydney to Hobart, alone or with friends, trimming sails, weathering storms, and repairing a flooding hull.",
+      "category": "other",
+      "category_note": "Co-op sailing simulation",
+      "tags": [
+        "single-player",
+        "multiplayer",
+        "co-op",
+        "desktop"
+      ],
+      "players": null,
+      "countries": [
+        "AU"
+      ],
+      "credit": {
+        "name": "T-R3x3r",
+        "url": "https://opengame.io/@T-R3x3r"
+      },
+      "preview_url": "https://media.opengamesandbox.com/media/ea74e162-df9a-4405-809f-0449dec57569/5f2e7d14-a67b-42db-8b3a-a8bfbe76581f/still.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/TR3x3r/status/2134928177839722654",
+        "author_handle": "@TR3x3r",
+        "role": "creator",
+        "posted_at": "2026-12-21"
+      },
+      "vibecoded": true,
+      "notes": "Built with GPT-6.3 Astra and Fable 5.2. Creator warns of a long initial load and says a powerful PC is required."
+    },
+    {
+      "name": "Neon Wars: Orbital Strike",
+      "url": "https://neon.danielfarina.com/",
+      "description": "Pilot a combat craft through orbital and planetary missions, firing lasers and missiles in a C++ game compiled to WebAssembly for WebGPU.",
+      "category": "shooters-survival",
+      "category_note": null,
+      "tags": [
+        "desktop",
+        "wasm",
+        "webgpu"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "Daniel_Farinax",
+        "url": "https://x.com/Daniel_Farinax"
+      },
+      "preview_url": "https://neon.danielfarina.com/og-preview.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/Daniel_Farinax/status/2136794165640048965",
+        "author_handle": "@Daniel_Farinax",
+        "role": "creator",
+        "posted_at": "2026-12-26"
+      },
+      "vibecoded": true,
+      "notes": "Requires a powerful desktop GPU; Chrome or Edge recommended. Initial download is roughly 800 MB according to the creator. Made with AI models."
+    },
+    {
+      "name": "WebClonk",
+      "url": "https://webclonk.com/",
+      "description": "Lead a crew of Clonks to dig for gold, build settlements, and fight in a browser port of LegacyClonk, playable solo or online without an account.",
+      "category": "other",
+      "category_note": "Action and settlement simulation",
+      "tags": [
+        "single-player",
+        "multiplayer",
+        "browser-port",
+        "wasm",
+        "webgl"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "wilmers_dorf",
+        "url": "https://x.com/wilmers_dorf"
+      },
+      "preview_url": "https://webclonk.com/preview.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/wilmers_dorf/status/2136594775918924062",
+        "author_handle": "@wilmers_dorf",
+        "role": "creator",
+        "posted_at": "2026-12-25"
+      },
+      "vibecoded": null,
+      "notes": "Keyboard required. Non-commercial fan project based on LegacyClonk."
+    },
+    {
+      "name": "Cricket 07",
+      "url": "https://cricket07.dhaiwat.com/",
+      "description": "Bat and bowl in EA Sports' 2006 cricket game inside a browser tab, playing solo against the computer, locally with controllers, or online against a friend.",
+      "category": "other",
+      "category_note": "Cricket sports game",
+      "tags": [
+        "single-player",
+        "multiplayer",
+        "browser-port",
+        "wasm",
+        "open-source"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "Dhaiwat Pandya",
+        "url": "https://x.com/dhaiwat"
+      },
+      "preview_url": "https://cricket07.dhaiwat.com/cricket07-logo.png",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/dhaiwat/status/2112483997762863187",
+        "author_handle": "@dhaiwat",
+        "role": "creator",
+        "posted_at": "2026-10-20"
+      },
+      "vibecoded": null,
+      "notes": "Earlier project; source post is from October 20, 2026. The hosted version loaded directly to the play menu. Page warns multiplayer may shut down because of server costs."
+    },
+    {
+      "name": "Rapid Tide",
+      "url": "https://rapid-tide.vercel.app/",
+      "description": "Race high-speed powerboats against computer rivals across four environments, boosting through waves and changing weather, or take boats out for free rides.",
+      "category": "racing",
+      "category_note": null,
+      "tags": [
+        "single-player",
+        "webgpu",
+        "webgl"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "CaffinatedAK",
+        "url": "https://x.com/CaffinatedAK"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/CaffinatedAK/status/2137334612825436258",
+        "author_handle": "@CaffinatedAK",
+        "role": "creator",
+        "posted_at": "2026-12-27"
+      },
+      "vibecoded": true,
+      "notes": "Built with Codex using Three.js, WebGPU, and WebGL 2. Headless Chrome fell back to WebGL."
+    },
+    {
+      "name": "Shift Riot",
+      "url": "https://shift-riot.pages.dev/",
+      "description": "Roam or race seven different cars through neon-lit cities and alpine forests, with both keyboard and touch controls.",
+      "category": "racing",
+      "category_note": null,
+      "tags": [
+        "single-player",
+        "desktop",
+        "mobile-friendly",
+        "webgpu"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "CaffinatedAK",
+        "url": "https://x.com/CaffinatedAK"
+      },
+      "preview_url": "https://shift-riot.pages.dev/shift-riot-card.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/CaffinatedAK/status/2133494429512261704",
+        "author_handle": "@CaffinatedAK",
+        "role": "creator",
+        "posted_at": "2026-12-17"
+      },
+      "vibecoded": true,
+      "notes": "The original shift-riot.vercel.app link redirects to shift-riot.pages.dev. Built with Codex."
+    },
+    {
+      "name": "Ash in Shibuya",
+      "url": "https://ash-in-shibuya.vercel.app/",
+      "description": "Explore Tokyo at night by walking across Shibuya, riding the train, or racing other drivers on the expressway, either solo or in a shared online city.",
+      "category": "exploration",
+      "category_note": null,
+      "tags": [
+        "single-player",
+        "multiplayer"
+      ],
+      "players": null,
+      "countries": [
+        "JP"
+      ],
+      "credit": {
+        "name": "Ash (@Ash700461187134)",
+        "url": "https://x.com/Ash700461187134"
+      },
+      "preview_url": "https://ash-in-shibuya.vercel.app/og-image.jpg?v=crossing-2",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/Ash700461187134/status/2135347156953571417",
+        "author_handle": "@Ash700461187134",
+        "role": "creator",
+        "posted_at": "2026-12-22"
+      },
+      "vibecoded": null,
+      "notes": "The game page includes an in-game billboard sponsorship link."
+    },
+    {
+      "name": "LEGO Creator",
+      "url": "https://creator.homerow.club/",
+      "description": "Build structures from virtual LEGO bricks, drive through your creations, and blow them apart in an unofficial browser port of the 1998 PC game.",
+      "category": "other",
+      "category_note": "Building sandbox",
+      "tags": [
+        "browser-port",
+        "webgl",
+        "desktop",
+        "mobile-friendly"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "Montoya (@miamislice)",
+        "url": "https://github.com/Montoya/creator"
+      },
+      "preview_url": "https://creator.homerow.club/og-image.png",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/miamislice/status/2136879822051619047",
+        "author_handle": "@miamislice",
+        "role": "creator",
+        "posted_at": "2026-12-26"
+      },
+      "vibecoded": null,
+      "notes": "The hosted version supplies converted game resources; no disc image is needed to play online."
+    },
+    {
+      "name": "OpenSpidey",
+      "url": "https://openspidey.com/",
+      "description": "Swing, shoot webs, and fight through Spider-Man (2000) or the experimental Spider-Man 2: Enter Electro in an unofficial browser port.",
+      "category": "arcade",
+      "category_note": null,
+      "tags": [
+        "browser-port",
+        "wasm",
+        "desktop",
+        "mobile-friendly"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "PatrikScully",
+        "url": "https://github.com/PatrikScully/OpenSpidey"
+      },
+      "preview_url": "https://openspidey.com/share.png",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/TheEmporium83/status/2135796970102858063",
+        "author_handle": "@TheEmporium83",
+        "role": "discovery",
+        "posted_at": "2026-12-23"
+      },
+      "vibecoded": null,
+      "notes": "First start downloads about 160 MB for Spider-Man. Save files must be downloaded and reuploaded by the player. This Spider-Man is distinct from the listed Superman (N64)."
+    },
+    {
+      "name": "The Simpsons: Hit & Run",
+      "url": "https://shar.harshvirdhaliwal.com/",
+      "description": "Explore Springfield on foot and by car with other players across seven connected levels in a WebAssembly port of the 2003 Simpsons game.",
+      "category": "open-world",
+      "category_note": null,
+      "tags": [
+        "multiplayer",
+        "browser-port",
+        "wasm",
+        "desktop",
+        "mobile-friendly"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "Harshvir Dhaliwal",
+        "url": "https://harshvirdhaliwal.com/"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/TheEmporium83/status/2133628925121044493",
+        "author_handle": "@TheEmporium83",
+        "role": "discovery",
+        "posted_at": "2026-12-17"
+      },
+      "vibecoded": null,
+      "notes": "Unofficial port. On first load without a user gesture, headless Chrome showed an audio-related launcher error; the game menu and online player count still appeared."
+    },
+    {
+      "name": "Haetori Spider 3",
+      "url": "https://haetori-living.spaces-current.workers.dev/",
+      "description": "Live as a 1.2 cm jumping spider in a 3D recreation of Kichijoji, Tokyo, hunting flies among real buildings, buses, trains, and Inokashira Park.",
+      "category": "open-world",
+      "category_note": null,
+      "tags": [
+        "webgl"
+      ],
+      "players": null,
+      "countries": [
+        "JP"
+      ],
+      "credit": {
+        "name": "masa",
+        "url": "https://x.com/masa_px"
+      },
+      "preview_url": "https://haetori-living.spaces-current.workers.dev/og-image.png?v=20261225b",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/masa_px/status/2137178165562966198",
+        "author_handle": "@masa_px",
+        "role": "creator",
+        "posted_at": "2026-12-27"
+      },
+      "vibecoded": true,
+      "notes": "Current version at this official URL is Haetori Spider 3. Its credits say it was created with AI assistance."
+    },
+    {
+      "name": "Goat Kicker",
+      "url": "https://lumhop.com/games/goatkicker",
+      "description": "Ride a mountain goat down an endless alpine ridge, jumping gaps, running along cliffs, and kicking other goats to stay in the run.",
+      "category": "arcade",
+      "category_note": null,
+      "tags": [
+        "single-player",
+        "desktop",
+        "mobile-friendly",
+        "webgl"
+      ],
+      "players": {
+        "min": 1,
+        "max": 1
+      },
+      "countries": [],
+      "credit": {
+        "name": "offsyntax",
+        "url": "https://x.com/offsyntax"
+      },
+      "preview_url": "https://lumhop.com/lumhop/share/goatkicker.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/offsyntax/status/2135464555870290047",
+        "author_handle": "@offsyntax",
+        "role": "creator",
+        "posted_at": "2026-12-22"
+      },
+      "vibecoded": true,
+      "notes": "Rebuilt with Opus 5.6. The creator linked this game in X replies; the source post points to the creator's bio."
+    },
+    {
+      "name": "Soulgate",
+      "url": "https://www.spawn.co/@izkimar/soulgate",
+      "description": "Move and dodge through swarms while your abilities attack automatically, then collect cards and loot, duel in arenas, and fight bosses with friends.",
+      "category": "shooters-survival",
+      "category_note": null,
+      "tags": [
+        "multiplayer",
+        "co-op"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "Izkimar",
+        "url": "https://www.spawn.co/@izkimar"
+      },
+      "preview_url": "https://spawnfile.io/dev/spawn-clips/v1/8cb3181b-c205-4316-8c48-34d1e96cb92e/seo-preview/release-1798602942358-thumb.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/Izkimar/status/2135164356388180388",
+        "author_handle": "@Izkimar",
+        "role": "creator",
+        "posted_at": "2026-12-22"
+      },
+      "vibecoded": true,
+      "notes": "Built with Opus 5.6. A GPU-less headless browser check could not start the 3D world; Spawn's page says people can play without signing in."
+    }
+  ]
+}
