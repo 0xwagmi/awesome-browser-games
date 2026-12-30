@@ -21,6 +21,10 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://sandwake.apps.grok.bot/"><img src="assets/thumbnails/arrakeen.jpg" width="144" height="81" alt="ARRAKEEN preview"></a></td>
+<td><h3><a href="https://sandwake.apps.grok.bot/">ARRAKEEN</a></h3>Ride a sandworm across the dunes, eat spice to grow, and cut rival worms off. `Multiplayer` <a title="Original post on X" href="https://x.com/deni_ersht/status/2136470370395791558"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://generals.wasm.ltd"><img src="assets/thumbnails/generals-zero-hour.jpg" width="144" height="81" alt="Command &amp; Conquer: Generals Zero Hour preview"></a></td>
 <td><h3><a href="https://generals.wasm.ltd">Command &amp; Conquer: Generals Zero Hour</a></h3>Play Generals Zero Hour in the browser after loading files from your own installed copy. `Browser port`</td>
 </tr>
@@ -104,6 +108,10 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/"><img src="assets/thumbnails/afterlight.jpg" width="144" height="81" alt="Afterlight preview"></a></td>
+<td><h3><a href="https://afterlight-piscine-des-ormes.openai.chatgpt.site/">Afterlight</a></h3>Walk an abandoned French swimming pool, take photographs, and read the notes that appear. <a title="Original post on X" href="https://x.com/Dimillian/status/2131676819099361417"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://alhambra.lazaroes.com/en/"><img src="assets/thumbnails/alhambra.jpg" width="144" height="81" alt="Alhambra preview"></a></td>
 <td><h3><a href="https://alhambra.lazaroes.com/en/">Alhambra</a></h3>Soar over Granada’s Alhambra as an eagle. By David Lázaro. 🇪🇸 Spain · <a title="Original post on X" href="https://x.com/_dlazaro/status/2136116146621362510"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
@@ -183,6 +191,10 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://blind-crest.zavrenn.workers.dev/"><img src="assets/thumbnails/blind-crest.jpg" width="144" height="81" alt="Blind Crest preview"></a></td>
+<td><h3><a href="https://blind-crest.zavrenn.workers.dev/">Blind Crest</a></h3>Race motorcycles on the Isle of Man Mountain Course. 🇮🇲 Isle of Man <a title="Original post on X" href="https://x.com/zavrenn/status/2134697104996008238"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://formula-blood.vercel.app/"><img src="assets/thumbnails/formula-blood.jpg" width="144" height="81" alt="Formula Blood preview"></a></td>
 <td><h3><a href="https://formula-blood.vercel.app/">Formula Blood</a></h3>Chase a championship across five circuits in a field of 20 cars. `Desktop & mobile`</td>
 </tr>
@@ -193,6 +205,10 @@
 <tr>
 <td width="156"><a href="https://miettes.freudix.studio/"><img src="assets/thumbnails/miettes.jpg" width="144" height="81" alt="Miettes preview"></a></td>
 <td><h3><a href="https://miettes.freudix.studio/">Miettes</a></h3>Race miniature cars around giant obstacles on a picnic table. `1–6 players`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://moonrally.racing/"><img src="assets/thumbnails/moon-rally.jpg" width="144" height="81" alt="Moon Rally preview"></a></td>
+<td><h3><a href="https://moonrally.racing/">Moon Rally</a></h3>Drive a rally car across the Moon, leaping craters in low gravity. <a title="Original post on X" href="https://x.com/Komew_/status/2137906253213176125"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://nfsu2.xyz/"><img src="assets/thumbnails/nfs-underground-2.jpg" width="144" height="81" alt="Need for Speed: Underground 2 preview"></a></td>
@@ -209,6 +225,10 @@
 <tr>
 <td width="156"><a href="https://opengame.io/g/ndjgzw334r"><img src="assets/thumbnails/riffraff-regatta.jpg" width="144" height="81" alt="Riffraff Regatta preview"></a></td>
 <td><h3><a href="https://opengame.io/g/ndjgzw334r">Riffraff Regatta</a></h3>Sail a racing yacht in first person from Sydney to Hobart, alone or with a crew. 🇦🇺 Australia <a title="Original post on X" href="https://x.com/TR3x3r/status/2134928177839722654"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://web.wyzga.com/sanki90/"><img src="assets/thumbnails/sanki-90.jpg" width="144" height="81" alt="Sanki ’90 preview"></a></td>
+<td><h3><a href="https://web.wyzga.com/sanki90/">Sanki ’90</a></h3>Pick a sled, saucer, or ski bob and ride down a snowy hill. <a title="Original post on X" href="https://x.com/wyzga/status/2136155480435150903"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://shift-riot.pages.dev/"><img src="assets/thumbnails/shift-riot.jpg" width="144" height="81" alt="Shift Riot preview"></a></td>
@@ -242,6 +262,14 @@
 <tr>
 <td width="156"><a href="https://opencommunityedition.com/"><img src="assets/thumbnails/halo-opence.jpg" width="144" height="81" alt="Halo: Combat Evolved preview"></a></td>
 <td><h3><a href="https://opencommunityedition.com/">Halo: Combat Evolved</a></h3>Play Halo: Combat Evolved in the browser from your own Xbox disc image. `Browser port`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://kevintngo.github.io/hollowcore/"><img src="assets/thumbnails/hollowcore.jpg" width="144" height="81" alt="HOLLOWCORE preview"></a></td>
+<td><h3><a href="https://kevintngo.github.io/hollowcore/">HOLLOWCORE</a></h3>Fight down nine dungeon floors, clear the lockdowns, and reach the core. <a title="Original post on X" href="https://x.com/kevin_t_ngo/status/2129620714445844975"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://ligne-morte-arcade.openai.chatgpt.site/"><img src="assets/thumbnails/ligne-morte-arcade.jpg" width="144" height="81" alt="Ligne Morte Arcade preview"></a></td>
+<td><h3><a href="https://ligne-morte-arcade.openai.chatgpt.site/">Ligne Morte Arcade</a></h3>Fight through a ruined Paris metro station, chain kills, and survive the last train. 🇫🇷 France <a title="Original post on X" href="https://x.com/Dimillian/status/2136350266886619543"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
 <td width="156"><a href="https://neon.danielfarina.com/"><img src="assets/thumbnails/neon-wars-orbital-strike.jpg" width="144" height="81" alt="Neon Wars: Orbital Strike preview"></a></td>
@@ -288,6 +316,10 @@
 ### Sports
 
 <table>
+<tr>
+<td width="156"><a href="https://web.wyzga.com/podaj/"><img src="assets/thumbnails/boisko-pod-blokiem.jpg" width="144" height="81" alt="Boisko pod blokiem preview"></a></td>
+<td><h3><a href="https://web.wyzga.com/podaj/">Boisko pod blokiem</a></h3>Walk onto a neighborhood pitch, kick the ball, and shoot at the goal. <a title="Original post on X" href="https://x.com/wyzga/status/2136192492542288048"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
 <tr>
 <td width="156"><a href="https://cricket07.dhaiwat.com/"><img src="assets/thumbnails/cricket-07.jpg" width="144" height="81" alt="Cricket 07 preview"></a></td>
 <td><h3><a href="https://cricket07.dhaiwat.com/">Cricket 07</a></h3>Bat and bowl in EA Sports Cricket 07, solo against the computer or online against a friend. `Browser port` `Multiplayer` <a title="Original post on X" href="https://x.com/dhaiwat/status/2112483997762863187"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
