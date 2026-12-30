@@ -21,6 +21,18 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://generals.wasm.ltd"><img src="assets/thumbnails/generals-zero-hour.jpg" width="144" height="81" alt="Command &amp; Conquer: Generals Zero Hour preview"></a></td>
+<td><h3><a href="https://generals.wasm.ltd">Command &amp; Conquer: Generals Zero Hour</a></h3>Play Generals Zero Hour in the browser after loading files from your own installed copy. `Browser port`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://chronodivide.com/"><img src="assets/thumbnails/chrono-divide.jpg" width="144" height="81" alt="Command &amp; Conquer: Red Alert 2 preview"></a></td>
+<td><h3><a href="https://chronodivide.com/">Command &amp; Conquer: Red Alert 2</a></h3>Play Red Alert 2 in the browser. Bring your own Red Alert 2 game files. `Browser port`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://johnimril.github.io/diablo_web/"><img src="assets/thumbnails/diablo.jpg" width="144" height="81" alt="Diablo preview"></a></td>
+<td><h3><a href="https://johnimril.github.io/diablo_web/">Diablo</a></h3>Start the Diablo shareware in the browser, or load DIABDAT.MPQ from your own copy for the full game. `Browser port`</td>
+</tr>
+<tr>
 <td width="156"><a href="https://diedhere-ak6.pages.dev/play"><img src="assets/thumbnails/died-here.jpg" width="144" height="81" alt="Died Here: The Shifting Hall preview"></a></td>
 <td><h3><a href="https://diedhere-ak6.pages.dev/play">Died Here: The Shifting Hall</a></h3>Jump a small doll across three haunted halls, grabbing stars and clearing gaps. A ghost of the last run follows. `Desktop & mobile`</td>
 </tr>
@@ -73,6 +85,10 @@
 <td width="156"><a href="https://xianliflc.github.io/java_port_games/chutang/play/index.en.html"><img src="assets/thumbnails/chronicles-early-tang.jpg" width="144" height="81" alt="Chronicles of the Early Tang preview"></a></td>
 <td><h3><a href="https://xianliflc.github.io/java_port_games/chutang/play/index.en.html">Chronicles of the Early Tang</a></h3>Walk towns, talk to characters, and fight turn-based battles in this unofficial keypad-era RPG port. `Browser port`</td>
 </tr>
+<tr>
+<td width="156"><a href="https://z2rs.com/"><img src="assets/thumbnails/zelda-ii.jpg" width="144" height="81" alt="Zelda II preview"></a></td>
+<td><h3><a href="https://z2rs.com/">Zelda II</a></h3>Play Zelda II in a browser reconstruction. Bring your own Zelda II (USA) ROM. `Own ROM` `Browser port`</td>
+</tr>
 </table>
 
 ### Collections
@@ -108,8 +124,20 @@
 <td><h3><a href="https://drive.instant.rw/">Kigali Drive</a></h3>Drive a car along real streets in Kigali, from the Convention Centre toward Amahoro Stadium. 🇷🇼 Rwanda <a title="Original post on X" href="https://x.com/troywrlds/status/2135414379407442252"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
+<td width="156"><a href="https://portals-endless-worlds.netlify.app/"><img src="assets/thumbnails/portals-endless-worlds.jpg" width="144" height="81" alt="Portals: Endless Worlds preview"></a></td>
+<td><h3><a href="https://portals-endless-worlds.netlify.app/">Portals: Endless Worlds</a></h3>Fly through an endless chain of generated worlds, each reached through a portal in the last. <a title="Original post on X" href="https://x.com/emollick/status/2119918307457577163"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://games.tslop.org/slopwater/"><img src="assets/thumbnails/slopwater.jpg" width="144" height="81" alt="Slopwater preview"></a></td>
 <td><h3><a href="https://games.tslop.org/slopwater/">Slopwater</a></h3>Follow sonar to sunken ruins in a tiny submarine.</td>
+</tr>
+<tr>
+<td width="156"><a href="https://starrynightrider.com"><img src="assets/thumbnails/starry-night-rider.jpg" width="144" height="81" alt="Starry Night Rider preview"></a></td>
+<td><h3><a href="https://starrynightrider.com">Starry Night Rider</a></h3>Ride through a 3D Starry Night, following the road over the village under the swirling sky. <a title="Original post on X" href="https://x.com/ebbyamir/status/2120284261089673376"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://what-the-water-keeps.vercel.app/"><img src="assets/thumbnails/what-the-water-keeps.jpg" width="144" height="81" alt="What the Water Keeps preview"></a></td>
+<td><h3><a href="https://what-the-water-keeps.vercel.app/">What the Water Keeps</a></h3>Steer a small boat along a lantern-lit waterway, or let the current carry you. <a title="Original post on X" href="https://x.com/kevin_t_ngo/status/2119868968307695818"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
@@ -208,16 +236,36 @@
 <td><h3><a href="https://fenrir-wolves.enrir-eb-uild.workers.dev/">FENRIR</a></h3>Shoot the armor off silver wolves, then take on the giant Fenrir boss in a browser boss fight. `Browser port` <a title="Original post on X" href="https://x.com/ice_n_game/status/2134658081493860627"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
+<td width="156"><a href="https://x8bitrain.github.io/webXash/"><img src="assets/thumbnails/webxash.jpg" width="144" height="81" alt="Half-Life and Counter-Strike 1.6 preview"></a></td>
+<td><h3><a href="https://x8bitrain.github.io/webXash/">Half-Life and Counter-Strike 1.6</a></h3>Play Half-Life or Counter-Strike 1.6 in the browser. Bring your own game folder or zip. `Browser port`</td>
+</tr>
+<tr>
+<td width="156"><a href="https://opencommunityedition.com/"><img src="assets/thumbnails/halo-opence.jpg" width="144" height="81" alt="Halo: Combat Evolved preview"></a></td>
+<td><h3><a href="https://opencommunityedition.com/">Halo: Combat Evolved</a></h3>Play Halo: Combat Evolved in the browser from your own Xbox disc image. `Browser port`</td>
+</tr>
+<tr>
 <td width="156"><a href="https://neon.danielfarina.com/"><img src="assets/thumbnails/neon-wars-orbital-strike.jpg" width="144" height="81" alt="Neon Wars: Orbital Strike preview"></a></td>
 <td><h3><a href="https://neon.danielfarina.com/">Neon Wars: Orbital Strike</a></h3>Pilot a combat craft through orbital and planetary missions, firing lasers and missiles. <a title="Original post on X" href="https://x.com/Daniel_Farinax/status/2136794165640048965"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://www.netquake.io/"><img src="assets/thumbnails/netquake.jpg" width="144" height="81" alt="NetQuake.io preview"></a></td>
+<td><h3><a href="https://www.netquake.io/">NetQuake.io</a></h3>Play Quake’s shareware episode in the browser, then keep going with files from your own copy. `Browser port`</td>
 </tr>
 <tr>
 <td width="156"><a href="https://openigi.com/"><img src="assets/thumbnails/openigi.jpg" width="144" height="81" alt="OpenIGI preview"></a></td>
 <td><h3><a href="https://openigi.com/">OpenIGI</a></h3>Revisit the original Project I.G.I. and I.G.I. 2 campaigns. `Browser port` `Online co-op`</td>
 </tr>
 <tr>
+<td width="156"><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp"><img src="assets/thumbnails/saltline.jpg" width="144" height="81" alt="Saltline preview"></a></td>
+<td><h3><a href="https://claude.ai/artifact/BGY1SztrAYcJQHSsnHHGmp">Saltline</a></h3>Fight through a port in first person, cut three uplink relays, and reach the boat. <a title="Original post on X" href="https://x.com/felixrieseberg/status/2119925633564463609"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://www.spawn.co/@izkimar/soulgate"><img src="assets/thumbnails/soulgate.jpg" width="144" height="81" alt="Soulgate preview"></a></td>
 <td><h3><a href="https://www.spawn.co/@izkimar/soulgate">Soulgate</a></h3>Move and dodge through swarms while your abilities attack automatically, then collect cards and fight bosses with friends. `Multiplayer` <a title="Original post on X" href="https://x.com/Izkimar/status/2135164356388180388"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://jk.q3js.com"><img src="assets/thumbnails/jedi-academy.jpg" width="144" height="81" alt="Star Wars Jedi Knight: Jedi Academy preview"></a></td>
+<td><h3><a href="https://jk.q3js.com">Star Wars Jedi Knight: Jedi Academy</a></h3>Fight with lightsabers and Force powers. Bring your own Jedi Academy .pk3 files. `Browser port`</td>
 </tr>
 <tr>
 <td width="156"><a href="https://play.playstillstars.com/"><img src="assets/thumbnails/still-stars.jpg" width="144" height="81" alt="Still Stars: The Game preview"></a></td>
@@ -230,6 +278,10 @@
 <tr>
 <td width="156"><a href="https://tboi.online/"><img src="assets/thumbnails/binding-of-isaac.jpg" width="144" height="81" alt="The Binding of Isaac: Repentance+ preview"></a></td>
 <td><h3><a href="https://tboi.online/">The Binding of Isaac: Repentance+</a></h3>Unofficial browser port of the full Repentance+ with mods, gamepad, and touch controls. `Browser port` <a title="Original post on X" href="https://x.com/chiikabu/status/2107367822330679351"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://op7418.github.io/guizang-game-skill/"><img src="assets/thumbnails/guizang.jpg" width="144" height="81" alt="雾锁山门 preview"></a></td>
+<td><h3><a href="https://op7418.github.io/guizang-game-skill/">雾锁山门</a></h3>Walk a snowy mountain path as a swordsman and fight through a mist-locked temple gate. <a title="Original post on X" href="https://x.com/op7418/status/2120694045299327187"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
