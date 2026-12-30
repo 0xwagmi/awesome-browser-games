@@ -11,7 +11,7 @@
 
 ## Contents
 
-**Games:** [Arcade](#arcade) · [Collections](#collections) · [Exploration](#exploration) · [Open world](#open-world) · [Puzzle](#puzzle) · [Racing](#racing) · [Shooters & survival](#shooters-and-survival) · [Sports](#sports)
+**Games:** [Arcade](#arcade) · [Adventure](#adventure) · [Collections](#collections) · [Exploration](#exploration) · [Open world](#open-world) · [Puzzle](#puzzle) · [Racing](#racing) · [Shooters & survival](#shooters-and-survival) · [Sports](#sports)
 
 **More:** [Browser experiments](#browser-experiments) · [Submit a game](#submit-a-game)
 
@@ -20,6 +20,10 @@
 ### Arcade
 
 <table>
+<tr>
+<td width="156"><a href="https://diedhere-ak6.pages.dev/play"><img src="assets/thumbnails/died-here.jpg" width="144" height="81" alt="Died Here: The Shifting Hall preview"></a></td>
+<td><h3><a href="https://diedhere-ak6.pages.dev/play">Died Here: The Shifting Hall</a></h3>Jump a small doll across three haunted halls, grabbing stars and clearing gaps. A ghost of the last run follows. `Desktop & mobile`</td>
+</tr>
 <tr>
 <td width="156"><a href="https://dbohdan.github.io/glider/"><img src="assets/thumbnails/glider.jpg" width="144" height="81" alt="Glider 4.0 preview"></a></td>
 <td><h3><a href="https://dbohdan.github.io/glider/">Glider 4.0</a></h3>Guide a paper glider through John Calhoun’s 1991 Mac classic, ported from Pascal to TypeScript. `Browser port` <a title="Original post on X" href="https://x.com/SupersocksIntel/status/2115135605336400381"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
@@ -31,6 +35,10 @@
 <tr>
 <td width="156"><a href="https://openspidey.com/"><img src="assets/thumbnails/openspidey.jpg" width="144" height="81" alt="OpenSpidey preview"></a></td>
 <td><h3><a href="https://openspidey.com/">OpenSpidey</a></h3>Swing, shoot webs, and fight through Spider-Man (2000) or the experimental Spider-Man 2: Enter Electro. `Browser port` `Desktop & mobile` <a title="Original post on X" href="https://x.com/TheEmporium83/status/2135796970102858063"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://treemiddle.github.io/orbidraft/"><img src="assets/thumbnails/orbidraft.jpg" width="144" height="81" alt="ORBIDRAFT preview"></a></td>
+<td><h3><a href="https://treemiddle.github.io/orbidraft/">ORBIDRAFT</a></h3>Drop orbs into a jar and merge matching ones. Score milestones unlock relic drafts. Classic and daily modes.</td>
 </tr>
 <tr>
 <td width="156"><a href="https://playpulp.vercel.app/"><img src="assets/thumbnails/pulp.jpg" width="144" height="81" alt="PULP preview"></a></td>
@@ -55,6 +63,15 @@
 <tr>
 <td width="156"><a href="https://wrongwaychicken.ohscene.com/"><img src="assets/thumbnails/wrong-way-chicken.jpg" width="144" height="81" alt="Wrong Way Chicken preview"></a></td>
 <td><h3><a href="https://wrongwaychicken.ohscene.com/">Wrong Way Chicken</a></h3>Dodge oncoming traffic on a wet motorway. You’re the chicken.</td>
+</tr>
+</table>
+
+### Adventure
+
+<table>
+<tr>
+<td width="156"><a href="https://xianliflc.github.io/java_port_games/chutang/play/index.en.html"><img src="assets/thumbnails/chronicles-early-tang.jpg" width="144" height="81" alt="Chronicles of the Early Tang preview"></a></td>
+<td><h3><a href="https://xianliflc.github.io/java_port_games/chutang/play/index.en.html">Chronicles of the Early Tang</a></h3>Walk towns, talk to characters, and fight turn-based battles in this unofficial keypad-era RPG port. `Browser port`</td>
 </tr>
 </table>
 
@@ -128,6 +145,10 @@
 <td width="156"><a href="https://opentim.net/"><img src="assets/thumbnails/opentim.jpg" width="144" height="81" alt="OpenTIM preview"></a></td>
 <td><h3><a href="https://opentim.net/">OpenTIM</a></h3>Build machines from springs, bridges, and lasers across 100 new puzzles, or make your own in a web port of The Incredible Machine. `Browser port` `Puzzle builder` <a title="Original post on X" href="https://x.com/rogerdickey/status/2122797161142264244"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
+<tr>
+<td width="156"><a href="https://wordjump.fun/"><img src="assets/thumbnails/wordjump.jpg" width="144" height="81" alt="WordJump preview"></a></td>
+<td><h3><a href="https://wordjump.fun/">WordJump</a></h3>Change one letter at a time to turn the start word into the target. Daily ladders, plus extra word modes.</td>
+</tr>
 </table>
 
 ### Racing
@@ -197,6 +218,10 @@
 <tr>
 <td width="156"><a href="https://www.spawn.co/@izkimar/soulgate"><img src="assets/thumbnails/soulgate.jpg" width="144" height="81" alt="Soulgate preview"></a></td>
 <td><h3><a href="https://www.spawn.co/@izkimar/soulgate">Soulgate</a></h3>Move and dodge through swarms while your abilities attack automatically, then collect cards and fight bosses with friends. `Multiplayer` <a title="Original post on X" href="https://x.com/Izkimar/status/2135164356388180388"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://play.playstillstars.com/"><img src="assets/thumbnails/still-stars.jpg" width="144" height="81" alt="Still Stars: The Game preview"></a></td>
+<td><h3><a href="https://play.playstillstars.com/">Still Stars: The Game</a></h3>Third-person 3D action through neon streets: shoot, use watch powers, and finish mission goals. Seven levels on the menu. `Desktop & mobile`</td>
 </tr>
 <tr>
 <td width="156"><a href="https://survivethenightgame.com/"><img src="assets/thumbnails/survive-the-night.jpg" width="144" height="81" alt="Survive The Night preview"></a></td>
