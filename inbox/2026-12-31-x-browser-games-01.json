@@ -1,0 +1,139 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2026-12-31-x-browser-games-01",
+    "collected_at": "2026-12-31T16:08:00Z",
+    "query": "Public X posts 2026-12-17..2026-12-31: browser/three.js/WebGL/vibe-coded game posts (incl. video posts without 'browser' or links) plus recent @threejs shares; kept only games with ~1,000+ likes on a post about the game."
+  },
+  "candidates": [
+    {
+      "name": "Woodcock Crossing",
+      "url": "https://momomonga.itch.io/woodcock-crossing",
+      "description": "A calm rhythm game where you rock an American woodcock in time with the music to walk it across a country road, through autumn, spring and dusk stages, collecting scenes in a photo album. No fail state.",
+      "category": "other",
+      "category_note": "rhythm",
+      "tags": [
+        "single-player",
+        "desktop",
+        "mobile-friendly"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "momomonga",
+        "url": "https://momomonga.itch.io"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/soundofrei/status/2137873485032771660",
+        "author_handle": "@soundofrei",
+        "role": "creator",
+        "posted_at": "2026-12-29"
+      },
+      "vibecoded": true,
+      "notes": "125,420 likes (read 2026-12-31). Creator's itch page says Claude Code and Codex were used; @soundofrei links the itch page as their own update. itch page checked via text fetch only."
+    },
+    {
+      "name": "HATO",
+      "url": "https://sirome.itch.io/hato",
+      "description": "Ride a scooter through an endless low-poly town, catch parcels that parachute from the sky and deliver them, or unfold wings and fly. Keyboard, gamepad and touch controls.",
+      "category": "open-world",
+      "category_note": null,
+      "tags": [
+        "desktop",
+        "mobile-friendly"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "sirome",
+        "url": "https://sirome.itch.io"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/sirome_ct/status/2136814629175332959",
+        "author_handle": "@sirome_ct",
+        "role": "creator",
+        "posted_at": "2026-12-26"
+      },
+      "vibecoded": null,
+      "notes": "2,906 likes on teaser post; launch post x.com/sirome_ct/status/2137952823338008819 has 1,250 (read 2026-12-31). Creator says built with Three.js in ~10 days with AI coding help."
+    },
+    {
+      "name": "Flyboard: Nova Marina",
+      "url": "https://meshy.land/games/flyboard-nova-marina",
+      "description": "A flyboard trick game: hover on twin water jets over a marina, chain flips and spins, and keep your balance to land combos across 25 challenges, with an easier beginner mode.",
+      "category": "other",
+      "category_note": "water sports / tricks",
+      "tags": [],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "Robin_QQQ",
+        "url": "https://x.com/Robin_QQQ"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/Robin_QQQ/status/2134230485006201049",
+        "author_handle": "@Robin_QQQ",
+        "role": "creator",
+        "posted_at": "2026-12-19"
+      },
+      "vibecoded": true,
+      "notes": "1,904 likes (read 2026-12-31). Creator says made with Astra 6.3 + Meshy + three.js; play link from creator's reply (meshy.land/s/SeYicu redirects here)."
+    },
+    {
+      "name": "Pokémon Racing",
+      "url": "https://play.taptap.com/g/jsj8a9-pokemon-racing",
+      "description": "An unofficial Pokémon fan racing game on TapTap Play: race along a coast, over water and into the sky, collecting crystals that make your partner evolve.",
+      "category": "racing",
+      "category_note": null,
+      "tags": [],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "三明治Shiewich",
+        "url": "https://x.com/ShiewichAI"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/ShiewichAI/status/2137986112786399511",
+        "author_handle": "@ShiewichAI",
+        "role": "creator",
+        "posted_at": "2026-12-29"
+      },
+      "vibecoded": null,
+      "notes": "1,775 likes (read 2026-12-31). Unofficial fan game using Pokémon IP. Page loads with a TapTap Play player; whether play needs a TapTap login was not confirmed."
+    },
+    {
+      "name": "Yellow Shift",
+      "url": "https://yellow-shift-nyc.vercel.app/",
+      "description": "Drive a yellow cab from Times Square to Grand Central through Midtown traffic in 60 seconds so your passenger makes the train, or cruise the neighborhood in free-drive mode.",
+      "category": "racing",
+      "category_note": null,
+      "tags": [],
+      "players": null,
+      "countries": [
+        "US"
+      ],
+      "credit": {
+        "name": "ektelligence",
+        "url": "https://x.com/ektelligence"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/ektelligence/status/2137914947170685301",
+        "author_handle": "@ektelligence",
+        "role": "creator",
+        "posted_at": "2026-12-29"
+      },
+      "vibecoded": true,
+      "notes": "1,067 likes (read 2026-12-31). Creator says built with Opus 5.6 + Blender + Three.js."
+    }
+  ]
+}
