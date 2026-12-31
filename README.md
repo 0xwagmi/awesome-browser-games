@@ -144,6 +144,10 @@
 <td><h3><a href="https://games.tslop.org/slopwater/">Slopwater</a></h3>Follow sonar to sunken ruins in a tiny submarine.</td>
 </tr>
 <tr>
+<td width="156"><a href="https://jankrom-games.openai.chatgpt.site/Still"><img src="assets/thumbnails/still.jpg" width="144" height="81" alt="STILL preview"></a></td>
+<td><h3><a href="https://jankrom-games.openai.chatgpt.site/Still">STILL</a></h3>Walk a beach under a hanging wave and shine a flashlight. Time moves only where the light falls. `Desktop & mobile` <a title="Original post on X" href="https://x.com/jankrom123/status/2138474705061310571"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://starrynightrider.com"><img src="assets/thumbnails/starry-night-rider.jpg" width="144" height="81" alt="Starry Night Rider preview"></a></td>
 <td><h3><a href="https://starrynightrider.com">Starry Night Rider</a></h3>Ride through a 3D Starry Night, following the road over the village under the swirling sky. <a title="Original post on X" href="https://x.com/ebbyamir/status/2120284261089673376"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
