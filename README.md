@@ -77,6 +77,10 @@
 <td><h3><a href="https://webclonk.com/">WebClonk</a></h3>Dig for gold, build settlements, and fight with a crew of Clonks, alone or online. `Browser port` `Multiplayer` <a title="Original post on X" href="https://x.com/wilmers_dorf/status/2136594775918924062"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
+<td width="156"><a href="https://momomonga.itch.io/woodcock-crossing"><img src="assets/thumbnails/woodcock-crossing.jpg" width="144" height="81" alt="Woodcock Crossing preview"></a></td>
+<td><h3><a href="https://momomonga.itch.io/woodcock-crossing">Woodcock Crossing</a></h3>Sway an American woodcock to the beat and walk it across a country road. Missed steps only make the bird wobble. `Desktop & mobile` <a title="Original post on X" href="https://x.com/soundofrei/status/2137873485032771660"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://wrongwaychicken.ohscene.com/"><img src="assets/thumbnails/wrong-way-chicken.jpg" width="144" height="81" alt="Wrong Way Chicken preview"></a></td>
 <td><h3><a href="https://wrongwaychicken.ohscene.com/">Wrong Way Chicken</a></h3>Dodge oncoming traffic on a wet motorway. You’re the chicken.</td>
 </tr>
@@ -161,6 +165,10 @@
 <td><h3><a href="https://haetori-living.spaces-current.workers.dev/">Haetori Spider 3</a></h3>Live as a 1.2 cm jumping spider in Kichijōji, hunting flies among real buildings, trains, and Inokashira Park. 🇯🇵 Japan <a title="Original post on X" href="https://x.com/masa_px/status/2137178165562966198"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 <tr>
+<td width="156"><a href="https://sirome.itch.io/hato"><img src="assets/thumbnails/hato.jpg" width="144" height="81" alt="HATO preview"></a></td>
+<td><h3><a href="https://sirome.itch.io/hato">HATO</a></h3>Ride a scooter through an endless town, deliver parcels that drop from the sky, or spread wings and fly. `Desktop & mobile` <a title="Original post on X" href="https://x.com/sirome_ct/status/2136814629175332959"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://shar.harshvirdhaliwal.com/"><img src="assets/thumbnails/simpsons-hit-run.jpg" width="144" height="81" alt="The Simpsons: Hit &amp; Run preview"></a></td>
 <td><h3><a href="https://shar.harshvirdhaliwal.com/">The Simpsons: Hit &amp; Run</a></h3>Explore Springfield on foot and by car with other players on one connected map of the seven levels. `Multiplayer` `Browser port` <a title="Original post on X" href="https://x.com/TheEmporium83/status/2133628925121044493"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
@@ -241,6 +249,10 @@
 <tr>
 <td width="156"><a href="https://bravekingame.com/summer-ride/"><img src="assets/thumbnails/summer-ride.jpg" width="144" height="81" alt="Summer Ride preview"></a></td>
 <td><h3><a href="https://bravekingame.com/summer-ride/">Summer Ride</a></h3>Ride from the flower fields to Sunset Pier, or take a quiet lap around Bellwater Lake. Free in your browser. <a title="Original post on X" href="https://x.com/nicky_tengku/status/2137191729069772904"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://yellow-shift-nyc.vercel.app/"><img src="assets/thumbnails/yellow-shift.jpg" width="144" height="81" alt="Yellow Shift preview"></a></td>
+<td><h3><a href="https://yellow-shift-nyc.vercel.app/">Yellow Shift</a></h3>Drive a yellow cab through Midtown traffic from Times Square toward Grand Central, or take a free ride around the neighborhood. 🇺🇸 United States `Desktop & mobile` <a title="Original post on X" href="https://x.com/ektelligence/status/2137914947170685301"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
@@ -327,6 +339,10 @@
 <tr>
 <td width="156"><a href="https://cricket07.dhaiwat.com/"><img src="assets/thumbnails/cricket-07.jpg" width="144" height="81" alt="Cricket 07 preview"></a></td>
 <td><h3><a href="https://cricket07.dhaiwat.com/">Cricket 07</a></h3>Bat and bowl in EA Sports Cricket 07, solo against the computer or online against a friend. `Browser port` `Multiplayer` <a title="Original post on X" href="https://x.com/dhaiwat/status/2112483997762863187"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
+<td width="156"><a href="https://meshy.land/games/flyboard-nova-marina"><img src="assets/thumbnails/flyboard-nova-marina.jpg" width="144" height="81" alt="Flyboard: Nova Marina preview"></a></td>
+<td><h3><a href="https://meshy.land/games/flyboard-nova-marina">Flyboard: Nova Marina</a></h3>Hover over a marina on twin water jets, then chain flips and spins through takeoff challenges. <a title="Original post on X" href="https://x.com/Robin_QQQ/status/2134230485006201049"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
 </table>
 
