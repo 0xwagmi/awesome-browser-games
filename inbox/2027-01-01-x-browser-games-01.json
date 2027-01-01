@@ -1,0 +1,148 @@
+{
+  "schema_version": 1,
+  "batch": {
+    "id": "2027-01-01-x-browser-games-01",
+    "collected_at": "2027-01-01T16:12:29Z",
+    "query": "Public X posts 2026-12-18 to 2027-01-01: browser, Three.js/WebGL and AI-built game posts with about 1,000+ likes, plus recent @threejs shares and Japanese browser-game posts."
+  },
+  "candidates": [
+    {
+      "name": "Kakapo Dances (カカポ、踊る。)",
+      "url": "https://kakapo.hitorikoubou.com/",
+      "description": "Free 3D rhythm game where a flightless kakapo dances through forest, coast and highland stages; you tap, hold and swipe in time. No sign-up and made to play on phones.",
+      "category": "other",
+      "category_note": "rhythm game",
+      "tags": [
+        "single-player",
+        "mobile-friendly"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "baga_king0",
+        "url": "https://x.com/baga_king0"
+      },
+      "preview_url": "https://kakapo.hitorikoubou.com/og.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/baga_king0/status/2138562211153145933",
+        "author_handle": "@baga_king0",
+        "role": "creator",
+        "posted_at": "2026-12-31"
+      },
+      "vibecoded": null,
+      "notes": "25,146 likes on the creator's post, read 2027-01-01. Play page loaded (title, stages, language picker); not played."
+    },
+    {
+      "name": "Shampoo no Kehai (シャンプーの気配)",
+      "url": "https://shampoo-no-kehai.com/",
+      "description": "Short Three.js horror game of about five minutes: you rinse your hair in a late-night shower with your eyes shut, holding to rinse, and must never turn around to look behind you.",
+      "category": "other",
+      "category_note": "short horror",
+      "tags": [
+        "single-player",
+        "mobile-friendly",
+        "webgl"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "ChiUTaShi",
+        "url": "https://x.com/ChiUTaShi"
+      },
+      "preview_url": "https://shampoo-no-kehai.com/ogp.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/ChiUTaShi/status/2135326634622554138",
+        "author_handle": "@ChiUTaShi",
+        "role": "creator",
+        "posted_at": "2026-12-22"
+      },
+      "vibecoded": null,
+      "notes": "7,773 likes on the creator's scenario-update post, read 2027-01-01. Post linked shampoo-no-kehai.pages.dev; page names shampoo-no-kehai.com, which serves the same game. Not played."
+    },
+    {
+      "name": "Theater of Operations",
+      "url": "https://westernfront.to/",
+      "description": "Large-scale WWII shooter built with Three.js: 50-vs-50 battles on procedural terrain with destructible buildings, weather, tanks and planes, played with mouse and keyboard on a computer.",
+      "category": "shooters-survival",
+      "category_note": null,
+      "tags": [
+        "multiplayer",
+        "desktop",
+        "webgl"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "rockyfellr",
+        "url": "https://x.com/rockyfellr"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/rockyfellr/status/2138392274035998941",
+        "author_handle": "@rockyfellr",
+        "role": "creator",
+        "posted_at": "2026-12-30"
+      },
+      "vibecoded": null,
+      "notes": "1,731 likes, read 2027-01-01. Features are from the post; page shows game controls (class, ammo, aim, reload). Creator inferred from author's replies fixing player bugs. Not played."
+    },
+    {
+      "name": "Thin Air",
+      "url": "https://half-breath.kviskr.workers.dev/",
+      "description": "First-person mountain game where you climb and ski a single ridge to find one man, with long-range rifle shooting that models wind and bullet drop. The site also hosts a three-part story, Half Breath. Needs a computer.",
+      "category": "exploration",
+      "category_note": null,
+      "tags": [
+        "single-player",
+        "desktop",
+        "webgpu"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "MrAndy",
+        "url": "https://x.com/MrAndy"
+      },
+      "preview_url": "https://half-breath.kviskr.workers.dev/landing/dele-2.jpg",
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/MrAndy/status/2136505575416492532",
+        "author_handle": "@MrAndy",
+        "role": "creator",
+        "posted_at": "2026-12-25"
+      },
+      "vibecoded": true,
+      "notes": "1,226 likes, read 2027-01-01. Play link from the creator's reply; he says it was built with Opus 5.6 using three.js + WebGPU. Phones get a landing page. Not played."
+    },
+    {
+      "name": "Snow Tit Huddle",
+      "url": "https://snowtithuddle.fun/",
+      "description": "Tiny Three.js game where you are one of a flock of snow tits (shima-enaga) huddled in the snow, trying to keep warm and make it through the night. A fan spin-off inspired by Woodcock Crossing.",
+      "category": "other",
+      "category_note": "cozy survival",
+      "tags": [
+        "single-player",
+        "webgl"
+      ],
+      "players": null,
+      "countries": [],
+      "credit": {
+        "name": "wobsobby",
+        "url": "https://x.com/wobsobby"
+      },
+      "preview_url": null,
+      "source": {
+        "platform": "x",
+        "post_url": "https://x.com/wobsobby/status/2138387480739213708",
+        "author_handle": "@wobsobby",
+        "role": "creator",
+        "posted_at": "2026-12-30"
+      },
+      "vibecoded": null,
+      "notes": "988 likes, read 2027-01-01 (just under 1,000). Play page loads with title screen and controls; not played."
+    }
+  ]
+}
