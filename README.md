@@ -161,6 +161,10 @@
 
 <table>
 <tr>
+<td width="156"><a href="https://canggu.cc/"><img src="assets/thumbnails/canggu-ride.jpg" width="144" height="81" alt="Canggu Ride preview"></a></td>
+<td><h3><a href="https://canggu.cc/">Canggu Ride</a></h3>Ride a scooter through the real streets of Canggu, Bali, and take five missions that start with a pizza delivery. 🇮🇩 Indonesia <a title="Original post on X" href="https://x.com/VictorMetelskiy/status/2138901259692437701"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://radar-normativo.com.mx/cdmx-roam/"><img src="assets/thumbnails/cdmx-roam.jpg" width="144" height="81" alt="CDMX Roam preview"></a></td>
 <td><h3><a href="https://radar-normativo.com.mx/cdmx-roam/">CDMX Roam</a></h3>Explore Mexico City on foot or by vehicle, or take a first shift delivering food by motorcycle. 🇲🇽 Mexico <a title="Original post on X" href="https://x.com/QuetzalRG/status/2136608170965414009"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
