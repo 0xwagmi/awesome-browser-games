@@ -64,7 +64,7 @@
     {
       "name": "Theater of Operations",
       "url": "https://westernfront.to/",
-      "description": "Large-scale WWII shooter built with Three.js: 50-vs-50 battles on procedural terrain with destructible buildings, weather, tanks and planes, played with mouse and keyboard on a computer.",
+      "description": "WWII shooter built with Three.js. The team's post describes 50-vs-50 battles on procedural terrain with destructible buildings, weather, tanks and planes. Made for mouse and keyboard on a computer.",
       "category": "shooters-survival",
       "category_note": null,
       "tags": [
@@ -75,8 +75,8 @@
       "players": null,
       "countries": [],
       "credit": {
-        "name": "rockyfellr",
-        "url": "https://x.com/rockyfellr"
+        "name": "Theater of Operations team (incl. rockyfellr)",
+        "url": "https://x.com/theaterofops"
       },
       "preview_url": null,
       "source": {
@@ -87,7 +87,7 @@
         "posted_at": "2026-12-30"
       },
       "vibecoded": null,
-      "notes": "1,731 likes, read 2027-01-01. Features are from the post; page shows game controls (class, ammo, aim, reload). Creator inferred from author's replies fixing player bugs. Not played."
+      "notes": "1,731 likes, read 2027-01-01. rockyfellr says 'We made' it and 'We're still actively developing it' (x.com/rockyfellr/status/2138397821128835323, 2137660020041109797). Features are from the post. Not played."
     },
     {
       "name": "Thin Air",
