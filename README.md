@@ -128,6 +128,10 @@
 <td><h3><a href="https://bisat.pages.dev/">Bisāt</a></h3>Take a flying carpet for a spin. Use `WASD` to steer and `Space` to rise.</td>
 </tr>
 <tr>
+<td width="156"><a href="https://anstap-bliss.pages.dev/"><img src="assets/thumbnails/bliss-exe.jpg" width="144" height="81" alt="bliss.exe preview"></a></td>
+<td><h3><a href="https://anstap-bliss.pages.dev/">bliss.exe</a></h3>Ride a bike over the Windows XP Bliss hill and look out at the coast beyond. `Desktop & mobile` <a title="Original post on X" href="https://x.com/anstapnever/status/2138666558079852938"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
+</tr>
+<tr>
 <td width="156"><a href="https://www.spawn.co/@spawn/earth-modded"><img src="assets/thumbnails/earth-modded.jpg" width="144" height="81" alt="earth (modded) preview"></a></td>
 <td><h3><a href="https://www.spawn.co/@spawn/earth-modded">earth (modded)</a></h3>Wander real streets around the planet, from alpine snowfields to coastal towns, as the ground, plants, and buildings change. `Multiplayer` <a title="Original post on X" href="https://x.com/EarthModded/status/2135405013111369894"><img src="assets/icons/x.png" width="16" height="16" alt="X source" align="absmiddle"></a></td>
 </tr>
